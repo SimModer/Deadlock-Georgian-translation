@@ -13,7 +13,7 @@ Unofficial Georgian (ქართული) translation for **Deadlock**.
 | Items | 🚧 In progress |
 | Other text | 🚧 In progress |
 
-**Translation matches game version:** _(add the game version/date here)_
+**Translation matches game version:** Holiday Greetings from NYC (December 10, 2026)
 
 ## Installation
 
