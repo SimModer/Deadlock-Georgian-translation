@@ -1,0 +1,60 @@
+# Deadlock Georgian Translation 🇬🇪
+
+Unofficial Georgian (ქართული) translation for **Deadlock**.
+
+> ⚠️ This is a fan-made project. It is not affiliated with or endorsed by Valve. Deadlock and all related assets belong to Valve Corporation. This repository contains only the Georgian translation files, not any original game content.
+
+## Status
+
+| Part | Progress |
+|------|----------|
+| UI / menus | 🚧 In progress |
+| Heroes & abilities | 🚧 In progress |
+| Items | 🚧 In progress |
+| Other text | 🚧 In progress |
+
+**Translation matches game version:** _(add the game version/date here)_
+
+## Installation
+
+Deadlock has no Georgian language option, so this translation works by **replacing the text files of another language** (English or Russian). The game will still show "English" (or "Russian") in its settings, but the text will appear in Georgian.
+
+1. Download this repository:
+   - Click the green **Code** button, then **Download ZIP**, and extract it.
+2. Open your Deadlock install folder. In Steam: right-click **Deadlock** → **Manage** → **Browse local files**.
+3. **Back up the original files first.** Copy the language files you are about to replace (English or Russian) to a safe folder.
+4. Copy the files from this repository's `game` folder into the Deadlock folder and **replace** the existing files when asked.
+5. Make sure the game language in Steam is set to the language you replaced:
+   - Steam → right-click **Deadlock** → **Properties** → **General** → **Language**.
+6. Launch Deadlock.
+
+> 💡 After a game update, Valve may overwrite or change the localization files. If the text goes back to English/Russian or looks broken, repeat the installation steps.
+
+## Uninstall
+
+Put your backed-up original files back, or use Steam's **Verify integrity of game files** (right-click **Deadlock** → **Properties** → **Installed Files**) to restore the originals.
+
+## Contributing
+
+Found a typo, a mistranslation, or untranslated text? Help is welcome!
+
+- Open an [Issue](../../issues) describing the problem (include a screenshot if possible), or
+- Submit a Pull Request with your fix.
+
+Please keep terminology consistent with the glossary (if one exists in this repo).
+
+## License
+
+The Georgian translation in this repository is licensed under CC BY-NC 4.0.
+
+Game content and original text © Valve Corporation.
+
+## Credits
+
+- Translation: [SimModer](https://github.com/SimModer)
+
+---
+
+# Georgian summary
+
+არაოფიციალური ქართული თარგმანი თამაში **Deadlock**-ისთვის. დაყენებისთვის შეცვალეთ თამაშის ინგლისური (ან რუსული) ენის ფაილები ამ საცავის ფაილებით. ჯერ შეინახეთ ორიგინალების ასლი.
