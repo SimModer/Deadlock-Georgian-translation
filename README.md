@@ -41,11 +41,10 @@ Found a typo, a mistranslation, or untranslated text? Help is welcome!
 - Open an [Issue](../../issues) describing the problem (include a screenshot if possible), or
 - Submit a Pull Request with your fix.
 
-Please keep terminology consistent with the glossary (if one exists in this repo).
-
 ## License
 
-TThe Georgian translation in this repository is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt it for non-commercial purposes, with credit, and must share modifications under the same license.
+The Georgian translation in this repository is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt the translation for non-commercial purposes, with credit, and must share adaptations under the same license.
+
 Game content and original text © Valve Corporation.
 
 ## Credits
