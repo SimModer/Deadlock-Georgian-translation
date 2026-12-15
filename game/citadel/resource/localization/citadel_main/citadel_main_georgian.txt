@@ -5942,10 +5942,10 @@
 		"Citadel_Hideout_Welcome" "კეთილი იყოს თქვენი მობრძანება თავშესაფარში"
 		"Citadel_Hideout_Play" "დააჭირეთ {g:citadel_binding:'Interact'} სათამაშო მოდის ასარჩევად"
 		"Citadel_Hideout_Watch" "დააჭირეთ {g:citadel_binding:'Interact'} მატჩების სანახავად"
-		"Citadel_Hideout_Heroes" "დააჭირეთ {g:citadel_binding:'Interact'} გმირების სნახავად"
+		"Citadel_Hideout_Heroes" "დააჭირეთ {g:citadel_binding:'Interact'} გმირების სანახავად"
 		"Citadel_Hideout_Learn" "დააჭირეთ {g:citadel_binding:'Interact'} თამაშის შესასწავლად"
 		"Citadel_Hideout_Ranked" "დააჭირეთ {g:citadel_binding:'Interact'} რეიტინგული სეზონის დეტალების სანახავად"
-		"Citadel_Hideout_VoteHero" "დააჭირეთ {g:citadel_binding:'Interact'} შემდეგი გმირის ხმის მიცემისთვის
+		"Citadel_Hideout_VoteHero" "დააჭირეთ {g:citadel_binding:'Interact'} შემდეგი გმირის ხმის მიცემისთვის"
 		"Citadel_Hideout_VotingStatus" "დააჭირეთ {g:citadel_binding:'Interact'} ხმის მიცემის დეტალების სანახავად"
 		"Citadel_Hideout_Resources" "დააჭირეთ {g:citadel_binding:'Interact'} რესურსების სანახავად"
 		"Citadel_Hideout_Exit" "დააჭირეთ {g:citadel_binding:'Interact'} Deadlock-ის დასატოვებლად"
