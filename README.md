@@ -8,9 +8,9 @@ Unofficial Georgian (ქართული) translation for **Deadlock**.
 
 | Part | Progress |
 |------|----------|
-| UI / menus | 🚧 In progress |
+| UI / menus | 🚧 Needs review |
 | Heroes & abilities | 🚧 In progress |
-| Items | 🚧 In progress |
+| Items | ✅ GC item/mod names translated — review needed |
 | Other text | 🚧 In progress |
 
 **Translation matches game version:** Holiday Greetings from NYC (December 10, 2026)
