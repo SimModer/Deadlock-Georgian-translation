@@ -1,6 +1,6 @@
 ﻿"lang"
 {
-	"Language"		"english"
+	"Language"		"Georgian"
 	"Tokens"
 	{
 
