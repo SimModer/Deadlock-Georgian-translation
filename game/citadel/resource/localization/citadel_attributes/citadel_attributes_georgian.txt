@@ -242,7 +242,7 @@
 		"StatDesc_StaminaRegenPerSecond_postfix"		"%"
 		"StatDesc_DashSpeedInMeters"								"დეშის სიჩქარე"
 		"StatDesc_DashSpeedInMeters_postvalue_label"				"დეშის სიჩქარე"
-		"StatDesc_DashSpeedInMeters_postfix"						"m/s"
+		"StatDesc_DashSpeedInMeters_postfix"						"მ/წმ"
 		"StatDesc_SpiritLifestealEffectiveness"					"სიცოცხლის მოპარვის ეფექტურობა"
 		"StatDesc_SpiritLifestealEffectiveness_postvalue_label"				"სიცოცხლის მოპარვის ეფექტურობა"
 		"StatDesc_SpiritLifestealEffectiveness_postfix"						"%"
@@ -283,7 +283,7 @@
 
 		"StatDesc_BulletSpeed"							"ტყვიის სიჩქარე"
 		"StatDesc_BulletSpeed_postvalue_label"							"ტყვიის სიჩქარე"
-		"StatDesc_BulletSpeed_postfix"					"m/s"
+		"StatDesc_BulletSpeed_postfix"					"მ/წმ"
 		"StatDesc_BulletSpeedIncrease"					"ტყვიის სიჩქარის ზრდა"
 		"StatDesc_BulletSpeedIncrease_postvalue_label"					"ტყვიის სიჩქარის ზრდა"
 		"StatDesc_BulletSpeedIncrease_postfix"			"%"
@@ -790,7 +790,7 @@
 		"HealLifePercentOutOfCombat_postfix"			" %"
 		
 		"TeleporterBonus"							"სირბილის სიჩქარის ბონუსი!"
-		"RunSpeed_postfix"						" m/s"
+		"RunSpeed_postfix"						" მ/წმ"
 
 		"WeaponRange_label"							"იარაღის მანძილი"
 
@@ -1625,10 +1625,10 @@
 		
 		"SpeedMax_label"								"სირბილის სიჩქარე"
 		"SpeedMax_postvalue_label"								"სირბილის სიჩქარე"
-		"SpeedMax_postfix"							" m/s"
+		"SpeedMax_postfix"							" მ/წმ"
 		"MoveSpeedMax_label"							"სირბილის სიჩქარე"
 		"MoveSpeedMax_postvalue_label"							"სირბილის სიჩქარე"
-		"MoveSpeedMax_postfix"						" m/s"
+		"MoveSpeedMax_postfix"						" მ/წმ"
 
 		"BulletDamagePercentAsTechDamage_label"		"დამატებითი სულის ზიანი"
 
@@ -1846,7 +1846,7 @@
 
 		//"MoveSpeedFriendlyBuff_prefix"			""
 		//"MoveSpeedFriendlyBuff_label"				"Ally Move Speed"
-		"MoveSpeedFriendlyBuff_postfix"			" m/s"
+		"MoveSpeedFriendlyBuff_postfix"			" მ/წმ"
 		
 		//"ProcBuildupPercent_label"					"Proc Buildup"
 		"ProcBuildupPercent_postfix"					"%"
@@ -2389,7 +2389,7 @@
 		"EndDuration_postfix"						"წმ"
 
 		//"FinalSlow_label"							"Slowest Speed"		
-		"FinalSlow_postfix"							"m/s"		
+		"FinalSlow_postfix"							"მ/წმ"		
 
 		"WeaponPowerPerStack_prefix"				"{s:sign}"
 		"WeaponPowerPerStack_label"					"იარაღის ზიანი თითო დაგროვებაზე"
@@ -2508,7 +2508,7 @@
 		//"upgrade_fervor/modifier_fervor/modifier_fervor_bonuses"	"Enrage Bonuses"
 		"FervorMovespeed_label"		"სირბილის სიჩქარე"
 		"FervorMovespeed_postvalue_label"		"სირბილის სიჩქარე"
-		"FervorMovespeed_postfix"	" m/s"
+		"FervorMovespeed_postfix"	" მ/წმ"
 		"FervorFireRate_label"		"სროლის სიჩქარე"
 		"FervorFireRate_postvalue_label"		"სროლის სიჩქარე"
 		"FervorFireRate_postfix"	"%"
@@ -3275,7 +3275,7 @@
 		"InlineAttribute_ReducedFireRate"	"შემცირებული სროლის სიჩქარე"
 		"InlineAttribute_BonusFireRate"	"დამატებითი სროლის სიჩქარე"
 		"InlineAttribute_MoveSpeed"		"სირბილის სიჩქარე"
-		"InlineAttribute_BonusMoveSpeed""მოძრაობის სიჩქარის ბონუსი"
+		"InlineAttribute_BonusMoveSpeed""bonus move speed"
 		"InlineAttribute_WeaponDamage"	"იარაღის ზიანი"
 		"InlineAttribute_BonusWeaponDamage"	"დამატებითი იარაღის ზიანი"
 		"InlineAttribute_SpiritResist"	"სულის მედეგობა"
@@ -3292,6 +3292,6 @@
 		"InlineAttribute_Pulling" "მიზიდვა"
 		"InlineAttribute_PureDamage"	"წმინდა ზიანი"
 		"InlineAttribute_Silence"	"გაჩუმება"
-		"InlineAttribute_BonusSprintSpeed""სირბილის სიჩქარის ბონუსი"
+		"InlineAttribute_BonusSprintSpeed""bonus sprint speed"
 	}
 }

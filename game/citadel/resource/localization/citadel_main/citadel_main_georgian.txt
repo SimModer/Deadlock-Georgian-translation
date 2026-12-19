@@ -1699,7 +1699,7 @@
 
 		"Citadel_Matchmaking_CannotCreateParty"						"მატჩის ძებნისას ჯგუფის შექმნა ან შეერთება შეუძლებელია."
 		"Citadel_Matchmaking_WaitingForParty"						"ჯგუფის მოლოდინი"
-		"Citadel_Matchmaking_SearchingForMatch"						"პოვნა"
+		"Citadel_Matchmaking_SearchingForMatch"						"ძებნა"
 		"Citadel_Matchmaking_ConnectingToServer"					"სერვერთან დაკავშირება"
 		"Citadel_Matchmaking_PartyMembersReady:f"					"{d:ready_party_members} / {d:party_members}"
 		"Citadel_Matchmaking_ElapsedTime"							"{s:queue_time}"
@@ -2318,11 +2318,11 @@
 		"CitadelHeroStats_Weapon_SecondaryFire"				"მეორადი სროლა"
 		"CitadelHeroStats_Weapon_ChargedShot"				"დამუხტული გასროლა"
 		"CitadelHeroStats_AltFire_ChargeTime_postvalue_label"		"დამუხტვის დრო"
-		"CitadelHeroStats_AltFire_ChargeTime_postfix"				"s"
+		"CitadelHeroStats_AltFire_ChargeTime_postfix"				"წმ"
 		"CitadelHeroStats_Weapon_Pellets_postvalue_label"			"ტყვია ერთ გასროლაზე"
 		"CitadelHeroStats_AltFire_AmmoPerShot_postvalue_label"		"ტყვია ერთ გასროლაზე"
 		"CitadelHeroStats_AltFire_ExplosionRadius_postvalue_label"	"აფეთქების რადიუსი"
-		"CitadelHeroStats_AltFire_ExplosionRadius_postfix"			"m"
+		"CitadelHeroStats_AltFire_ExplosionRadius_postfix"			"მ"
 
 		"Citadel_Shop_Sort_Tooltip_Categories"				"ნივთების დალაგება კატეგორიის მიხედვით"
 		"Citadel_Shop_Sort_Tooltip_Tier"					"ნივთების დალაგება ფასის მიხედვით"
@@ -4204,7 +4204,7 @@
 		"OS_Default_Device"								"ნაგულისხმევი მოწყობილობა"
 
 		"citadel_settings_milliseconds_postfix"			" ms"
-		"citadel_settings_seconds_postfix"				" s"
+		"citadel_settings_seconds_postfix"				" წმ"
 		"citadel_settings_fps_postfix"					" fps"
 		"citadel_settings_degrees_postfix"				"°"
 		"citadel_settings_pixels_postfix"				" px"
@@ -5909,7 +5909,7 @@
 		"citadel_chat_item_draft_reaction_rare"					"იშვიათი!"
 		"citadel_chat_item_draft_reaction_legendary"			"ლეგენდარული!"
 
-		"citadel_ping_cooldown_seconds_postfix"					"s"
+		"citadel_ping_cooldown_seconds_postfix"					"წმ"
 
 		//-----------------------------------------------------------------------------
 		// END Chat
