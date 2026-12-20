@@ -13,7 +13,7 @@ Unofficial Georgian (ქართული) translation for **Deadlock**.
 | Items | ✅ GC item/mod names translated — review needed |
 | Other text | 🚧 In progress |
 
-**Translation matches game version:** Holiday Greetings from NYC (December 10, 2026)
+**Translation matches game version:** Street Brawl Hotfix - 12-19-2026
 
 ## Installation
 

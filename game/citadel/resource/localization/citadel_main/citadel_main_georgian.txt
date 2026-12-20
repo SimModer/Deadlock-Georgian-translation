@@ -6214,7 +6214,8 @@
 		"map_district_building_belltower"		"ზარების კოშკი"
 
 		// Halloween
-		"AbilityButtonHint_HalloweenTroll"		"Trick or Treat ტროლისთვის — მძიმე ახლო ბრძოლით ტკბილეულის გადაცემა"
-		"AbilityButtonHint_HalloweenCauldron"		"ტკბილეულის მისაღებად მძიმე ახლო ბრძოლა"
+		"AbilityButtonHint_HalloweenTroll"		"Troll Trick or Treat - Heavy Melee to Give Candy"
+		"AbilityButtonHint_HalloweenCauldron"		"Heavy Melee to get Candy"
 	}
 }
+
