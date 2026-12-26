@@ -8,12 +8,12 @@ Unofficial Georgian (ქართული) translation for **Deadlock**.
 
 | Part | Progress |
 |------|----------|
-| UI / menus | 🚧 Needs review |
-| Heroes & abilities | 🚧 In progress |
-| Items | ✅ GC item/mod names translated — review needed |
-| Other text | 🚧 In progress |
+| UI / menus | 🚧 Review needed |
+| Heroes & abilities | 🚧 Review needed |
+| Items & mods | 🚧 Review needed |
+| Other text | 🚧 Review needed |
 
-**Translation matches game version:** Street Brawl Hotfix - 12-19-2026
+**Translation matches game version:** The Broker Arrives for the Holidays
 
 ## Installation
 
@@ -23,7 +23,7 @@ Deadlock has no Georgian language option, so this translation works by **replaci
    - Click the green **Code** button, then **Download ZIP**, and extract it.
 2. Open your Deadlock install folder. In Steam: right-click **Deadlock** → **Manage** → **Browse local files**.
 3. **Back up the original files first.** Copy the language files you are about to replace (English or Russian) to a safe folder.
-4. Copy the files from this repository's `game` folder into the Deadlock folder and **replace** the existing files when asked.
+4. Rename each `_georgian.txt` file to match the language file you are replacing (for example, `citadel_main_georgian.txt` to `citadel_main_english.txt`). Keep it in the same localization subfolder, then copy it into the Deadlock folder and **replace** the original file.
 5. Make sure the game language in Steam is set to the language you replaced:
    - Steam → right-click **Deadlock** → **Properties** → **General** → **Language**.
 6. Launch Deadlock.

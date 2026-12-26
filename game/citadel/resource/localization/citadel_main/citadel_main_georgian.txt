@@ -636,7 +636,10 @@
 		"Citadel_Shop_AbilityIsImbued"								"გაძლიერებულია უნარით: {s:imbuing_ability_name}"
 		"Citadel_Shop_AbilityIsImbuing"								"გაძლიერება მიენიჭება უნარს: {s:imbued_ability_name}"
 
-		"Citadel_Shop_InCombat_Alert"								"ზიანის გაფრთხილება"
+		"Citadel_Shop_InCombat_Alert"								"Damage Warning"
+		"Citadel_Shop_PurchaseOverride_Title"						"თქვენ {s:modifier_name}-ის სამიზნე გახდით."
+		"Citadel_Shop_PurchaseOverride_Desc"						"თქვენთვის ნივთებს ვერ იყიდით, სანამ თქვენს საიდუმლო სანტას საჩუქარს არ უყიდით:"
+		"Citadel_Shop_PurchaseOverride_Item"						"{s:item_name} ({s:item_category})"
 		"Citadel_Shop_EnterPurchase_Key"							"Enter"
 		"Citadel_Shop_EnterPurchase_Purchase"					"შესაძენად {s:enter_purchase_item}"
 		"Citadel_Shop_EnterPurchase_Sell"						"გასაყიდად {s:enter_purchase_item}"
@@ -957,10 +960,37 @@
 		"Citadel_Survey_Question_HeroDisable_LowLabel"			"საშინლად"
 		"Citadel_Survey_Question_HeroDisable_HighLabel"			"შესანიშნავად"
 
-		"Citadel_Survey_Question_HeroUtility"					"რამდენად კარგია ეს გმირი <span class=\"playAsHighlight\"><b>მასობრივი კონტროლის გარეშე დახმარებაში ან მოკავშირეების განკურნებაში</b></span>?"
-		"Citadel_Survey_Question_HeroUtility_LowLabel"			"საშინლად"
-		"Citadel_Survey_Question_HeroUtility_HighLabel"			"შესანიშნავად"
+		"Citadel_Survey_Question_HeroUtility"					"How good is this hero at <span class=\"playAsHighlight\"><b>non-cc utility or allied healing</b></span>?"
+		"Citadel_Survey_Question_HeroUtility_LowLabel"			"Awful"
+		"Citadel_Survey_Question_HeroUtility_HighLabel"			"Great"
 
+		"Citadel_Survey_Question_ChristmasBrokerRanked"				"პირადად თქვენ მოგწონთ, რომ საშობაო ბროკერი რეიტინგულ რეჟიმში ხელმისაწვდომია?"
+		"Citadel_Survey_Question_ChristmasBrokerRanked_LowLabel"	"არ მომწონს"
+		"Citadel_Survey_Question_ChristmasBrokerRanked_HighLabel"	"მომწონს"
+
+		"Citadel_Survey_Question_ChristmasBrokerNormal"				"პირადად თქვენ მოგწონთ, რომ საშობაო ბროკერი სტანდარტულ რეჟიმში ხელმისაწვდომია?"
+		"Citadel_Survey_Question_ChristmasBrokerNormal_LowLabel"	"არ მომწონს"
+		"Citadel_Survey_Question_ChristmasBrokerNormal_HighLabel"	"მომწონს"
+
+		"Citadel_Survey_Question_ChristmasBrokerBrawl"				"პირადად თქვენ მოგწონთ, რომ საშობაო ბროკერი ქუჩის ჩხუბში ხელმისაწვდომია?"
+		"Citadel_Survey_Question_ChristmasBrokerBrawl_LowLabel"		"არ მომწონს"
+		"Citadel_Survey_Question_ChristmasBrokerBrawl_HighLabel"	"მომწონს"
+
+		"Citadel_Survey_Question_SimpleEventsRanked"				"მოგწონთ, რომ რეიტინგულ რეჟიმში სხვა მარტივი ღონისძიებებიც ხელმისაწვდომია?"
+		"Citadel_Survey_Question_SimpleEventsRanked_LowLabel"		"არ მომწონს"
+		"Citadel_Survey_Question_SimpleEventsRanked_HighLabel"		"მომწონს"
+
+		"Citadel_Survey_Question_SimpleEventsNormal"				"მოგწონთ, რომ სტანდარტულ რეჟიმში სხვა მარტივი ღონისძიებებიც ხელმისაწვდომია?"
+		"Citadel_Survey_Question_SimpleEventsNormal_LowLabel"		"არ მომწონს"
+		"Citadel_Survey_Question_SimpleEventsNormal_HighLabel"		"მომწონს"
+
+		"Citadel_Survey_Question_SimpleEventsBrawl"					"მოგწონთ, რომ ქუჩის ჩხუბში სხვა მარტივი ღონისძიებებიც ხელმისაწვდომია?"
+		"Citadel_Survey_Question_SimpleEventsBrawl_LowLabel"		"არ მომწონს"
+		"Citadel_Survey_Question_SimpleEventsBrawl_HighLabel"		"მომწონს"
+
+		"Citadel_Survey_Question_ChristmasFun"						"მთლიანობაში, საშობაო ბროკერის განახლება სახალისოა?"
+		"Citadel_Survey_Question_ChristmasFun_LowLabel"				"ძალიან მოსაწყენია"
+		"Citadel_Survey_Question_ChristmasFun_HighLabel"			"ძალიან სახალისოა"
 
 		// Book
 		//"Citadel_Book_NotEnoughXP"							"ამ თავის გასახსნელად საჭიროა {d:unlock_cost}, თქვენ კი მხოლოდ {d:available_unlocks} გაქვთ ხელმისაწვდომი. ითამაშეთ მეტი მატჩი დამატებითი განბლოკვების მოსაპოვებლად."
@@ -1766,7 +1796,8 @@
 
 		"Citadel_HideoutBallJuggle_Increment"						"{s:value}x"
 		"Citadel_HideoutBallJuggle_Land"							"{s:value}x"
-		"Citadel_Dashboard_ShowHeroLabHeroes"						"ექსპერიმენტული გმირების ჩვენება"
+		"Citadel_HideoutPropInspect_Controls"						"დასატრიალებლად გადაათრიეთ • მასშტაბის შესაცვლელად მაუსის ბორბალი დაატრიალეთ"
+		"Citadel_Dashboard_ShowHeroLabHeroes"						"Show Experimental Heroes"
 
 		"Citadel_OrbClaimTime_postfix"								"ms"
 
@@ -2175,10 +2206,14 @@
 		"Citadel_Graph_Souls_Denies"					"დენაები"
 		"Citadel_Graph_Souls_TeamBonus"					"გუნდის დაწევის ბონუსი"
 
-		"Citadel_Graph_Souls_AbilityAssassinate"					"უნარით მკვლელობა"
-		"Citadel_Graph_Souls_ItemTrophyCollector"					"ტროფეების შემგროვებელი"
-		"Citadel_Graph_Souls_ItemCultistSacrifice"					"კულტისტის მსხვერპლი"
-		"Citadel_Graph_Souls_ItemGooseEgg"					"ოქროს ბატის კვერცხი"
+		"Citadel_Graph_Souls_AbilityAssassinate"					"Ability Assassinate"
+		"Citadel_Graph_Souls_ItemTrophyCollector"					"Trophy Collector"
+		"Citadel_Graph_Souls_ItemCultistSacrifice"					"Cultist Sacrifice"
+		"Citadel_Graph_Souls_ItemGooseEgg"					"Golden Goose Egg"
+		"Citadel_Graph_Souls_ItemScroogesLedger"					"სკრუჯის დავთარი"
+		"Citadel_Graph_Souls_ItemCharityKettle"					"საქველმოქმედო ქვაბი"
+		"Citadel_Graph_Souls_ItemSixGeeseALaying"					"ექვსი მდებელი ბატი"
+		"Citadel_Graph_Souls_ItemNaughtyList"					"ცელქთა სია"
 
 		"Citadel_Graph_PermanentBuff_SpiritPower"				"სულის ძალა"
 		"Citadel_Graph_PermanentBuff_FireRate"					"სროლის სიჩქარე"
@@ -4060,6 +4095,7 @@
 		"citadel_keybind_item2"							"ნივთი 2"
 		"citadel_keybind_item3"							"ნივთი 3"
 		"citadel_keybind_item4"							"ნივთი 4"
+		"citadel_keybind_item5"							"ნივთი 5"
 		"citadel_keybind_forward"						"წინ სვლა"
 		"citadel_keybind_backwards"						"უკან სვლა"
 		"citadel_keybind_left"							"მარცხნივ სვლა"
@@ -5958,8 +5994,12 @@
 		"Citadel_Hideout_VaultHint01"				"{g:citadel_binding:'AbilityMelee'} ახლო ბრძოლა სულების შესაგროვებლად"
 		"Citadel_Hideout_VaultHint02"				"{g:citadel_binding:'AbilityMelee'} ახლო ბრძოლა მოციმციმე განათების დროს ბონუსებისთვის, მძიმე ახლო ბრძოლა კიდევ უფრო მეტისთვის"
 		"Citadel_Hideout_HeavyCrate"		"გეჭიროთ {g:citadel_binding:'AbilityMelee'} მძიმე ახლო ბრძოლით დასანგრევად"
+		"Citadel_Hideout_Inspect"		"დააჭირეთ {g:citadel_binding:'Interact'} დასათვალიერებლად"	
+		"Citadel_Hideout_Inspect_Hold"		"გეჭიროთ {g:citadel_binding:'Interact'} დასათვალიერებლად"	
+		"Citadel_Hideout_SpikedEggnog"		"დააჭირეთ {g:citadel_binding:'Interact'} ეგნოგის დასალევად"
+		"Citadel_Hideout_MusicBox"		"დააჭირეთ {g:citadel_binding:'Interact'} მუსიკალური ყუთის ასამუშავებლად"
 
-		"citadel_keybind_hideout_use"					"თავშესაფრის ობიექტებთან ურთიერთქმედება"
+		"citadel_keybind_hideout_use"					"Interact with Hideout object"
 		"citadel_keybind_hideout_news"					"ბოლო სიახლეების ჩვენება"
 		"citadel_keybind_hideout_cancel_matchmaking"	"მატჩის ძებნის გაუქმება"
 		"citadel_keybind_hideout_accept_request"		"მოთხოვნის მიღება"

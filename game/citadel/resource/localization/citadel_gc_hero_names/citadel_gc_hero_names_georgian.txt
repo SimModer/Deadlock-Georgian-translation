@@ -208,9 +208,9 @@
 		"hero_nurse:n" "Nurse Harrow"
 		"hero_nurse_search:n" "Nurse Harrow"
 		"hero_nurse_sort:n" "Nurse Harrow"
-		"hero_ratking:n" "Rat King"
-		"hero_ratking_search:n" "Rat King"
-		"hero_ratking_sort:n" "Rat King"
+		"hero_ratking:n" "ვირთხების მეფე"
+		"hero_ratking_search:n" "ვირთხების მეფე"
+		"hero_ratking_sort:n" "ვირთხების მეფე"
 
 		// Hero names for rich presence
 		"Steam_RP_hero_vampire"			"ვამპირი"
@@ -301,7 +301,7 @@
 		"Steam_RP_hero_opera"			"Opera"
 		"Steam_RP_hero_nurse"			"Nurse Harrow"
 		"Steam_RP_hero_baba"			"Baba"
-		"Steam_RP_hero_ratking"			"Rat King"
+		"Steam_RP_hero_ratking"			"ვირთხების მეფე"
 		"Steam_RP_hero_artist"			"ვიოლეტი"
 		"Steam_RP_hero_chessmaster"		"სოლომონი"
 	}

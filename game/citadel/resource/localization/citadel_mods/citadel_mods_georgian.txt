@@ -1,6 +1,6 @@
 ﻿"lang"
 {
-	"Language"		"english"
+	"Language"		"Georgian"
 	"Tokens"
 	{
 
@@ -9,295 +9,295 @@
 		//-----------------------------------------------------------------------------
 
 		//Ammo Scavenger
-		"upgrade_ammo_scavenger_desc"		"Any time you secure or deny a Soul from an entity you <span class=\"highlight\">get ammo back</span> and gain stacking <span class=\"highlight\">Spirit Power</span>.<br>At Max Stacks, gain bonus Sprint speed"
+		"upgrade_ammo_scavenger_desc"		"როცა სულს აიღებთ ან მოწინააღმდეგეს მის აღებას შეუშლით ხელს, <span class=\"highlight\">ტყვიები შეგევსებათ</span> და დაგროვებად <span class=\"highlight\">სულის ძალას</span> მიიღებთ.<br>დაგროვებების მაქსიმალურ რაოდენობას რომ მიაღწევთ, სირბილის დამატებით სიჩქარეს მიიღებთ."
 		"AmmoPerSoul_prefix"				"+"
-		"AmmoPerSoul_label"					"Ammo Per Soul"
-		"AmmoPerSoul_postvalue_label"					"Ammo Per Soul"
+		"AmmoPerSoul_label"					"ტყვიები თითო სულზე"
+		"AmmoPerSoul_postvalue_label"					"ტყვიები თითო სულზე"
 		"SpiritPowerPerSoul_prefix"			"+"
-		"SpiritPowerPerSoul_label"			"Spirit Power Per Soul"
-		"SpiritPowerPerSoul_postvalue_label"			"Spirit Power Per Soul"
-		"AmmoScavengerDuration_label"		"Duration"
-		"AmmoScavengerDuration_postvalue_label"		"Duration"
-		"AmmoScavengerDuration_postfix"		"s"
+		"SpiritPowerPerSoul_label"			"სულის ძალა თითო სულზე"
+		"SpiritPowerPerSoul_postvalue_label"			"სულის ძალა თითო სულზე"
+		"AmmoScavengerDuration_label"		"ხანგრძლივობა"
+		"AmmoScavengerDuration_postvalue_label"		"ხანგრძლივობა"
+		"AmmoScavengerDuration_postfix"		"წმ"
 
 		//Melee Lifesteal
-		"upgrade_lifestrike_gauntlets_desc"	"Your next <span class=\"highlight\">Melee</span> attack <span class=\"highlight\">heals you</span>. <span class=\"diminish\"><br><br>This heal is {s:NonHeroHealPct}% effective vs non-heroes. <br>Cooldown is {s:LightMeleeCooldownMult}x as long for Light Melee hits.</span>"
-		"LifestrikeHeal_label"				"Heal on Melee Hit"
-		"LifestrikeHeal_postvalue_label"				"Heal on Melee Hit"
+		"upgrade_lifestrike_gauntlets_desc"	"თქვენი შემდეგი <span class=\"highlight\">ახლო ბრძოლის</span> შეტევა <span class=\"highlight\">გკურნავთ</span>. <span class=\"diminish\"><br><br>ეს განკურნება არა-გმირებზე {s:NonHeroHealPct}%-ით ეფექტურია. <br>მსუბუქი ახლო ბრძოლის დარტყმებისას ქულდაუნი {s:LightMeleeCooldownMult}-ჯერ ხანგრძლივია.</span>"
+		"LifestrikeHeal_label"				"განკურნება ახლო ბრძოლის დარტყმისას"
+		"LifestrikeHeal_postvalue_label"				"განკურნება ახლო ბრძოლის დარტყმისას"
 
 		//Tesla Bullets
-		"upgrade_chain_lightning_desc"	"Your bullets have a chance to <span class=\"highlight\">shock</span> your target. The <span class=\"highlight\">shock</span> will jump to a nearby enemy."
+		"upgrade_chain_lightning_desc"	"თქვენს ტყვიებს აქვთ შანსი, <span class=\"highlight\">შოკში ჩააგდონ</span> სამიზნე. <span class=\"highlight\">შოკი</span> ახლომდებარე მტერზეც გადახტება."
 
 		//Galvanic Storm
-		"GalvanicBuffDuration_label"						"Duration"
-		"GalvanicBuffDuration_postvalue_label"						"Duration"
-		"GalvanicBuffDuration_postfix"					"s"
+		"GalvanicBuffDuration_label"						"ხანგრძლივობა"
+		"GalvanicBuffDuration_postvalue_label"						"ხანგრძლივობა"
+		"GalvanicBuffDuration_postfix"					"წმ"
 
 		//Silence Glyph
-		"upgrade_targeted_silence_desc"	"Launch an expanding projectile which <span class=\"highlight\">Silences</span> enemies for a short duration and deals impact damage. <br><br><span class=\"diminish\">Silence does not interrupt channeling abilities.</span>"
-		"ResistReductionDuration_label"	"Resist Reduction Duration"
-		"ResistReductionDuration_postvalue_label"	"Resist Reduction Duration"
-		"ResistReductionDuration_postfix"	"s"
+		"upgrade_targeted_silence_desc"	"გაისროლეთ გაფართოებადი ჭურვი, რომელიც მტრებს მცირე ხნით <span class=\"highlight\">აჩუმებს</span> და შეჯახებისას ზიანს აყენებს. <br><br><span class=\"diminish\">გაჩუმება არხის უნარების გამოყენებას არ წყვეტს.</span>"
+		"ResistReductionDuration_label"	"წინააღმდეგობის შემცირების ხანგრძლივობა"
+		"ResistReductionDuration_postvalue_label"	"წინააღმდეგობის შემცირების ხანგრძლივობა"
+		"ResistReductionDuration_postfix"	"წმ"
 
 		//EMP Bullets
-		"upgrade_proc_silence_desc"		"Your bullets build up to a <span class=\"highlight\">Silence</span>. Victims are immune to the build up for <span class=\"highlight\">{s:ImmunityDuration}s</span> after silence expires."
-		"upgrade_proc_silence_debuff_desc"		"Your bullets reduce the target's <span class=\"highlight\">outgoing spirit damage</span>."
-		"proc_silence_buildup"			"Silence Building..."
-		"modifier_citadel_silence_proc_tech_damage_reduction"	"-Spirit Damage"
+		"upgrade_proc_silence_desc"		"თქვენი ტყვიები <span class=\"highlight\">გაჩუმების</span> ეფექტს აგროვებს. ეფექტის დასრულების შემდეგ სამიზნე <span class=\"highlight\">{s:ImmunityDuration}წმ</span>-ის განმავლობაში მის დაგროვებაზე იმუნურია."
+		"upgrade_proc_silence_debuff_desc"		"თქვენი ტყვიები სამიზნის <span class=\"highlight\">სულის მიყენებულ ზიანს</span> ამცირებს."
+		"proc_silence_buildup"			"გაჩუმების დაგროვება..."
+		"modifier_citadel_silence_proc_tech_damage_reduction"	"-სულის ზიანი"
 
 		//Silencer
-		"upgrade_silencer_active"		"For the next {s:AbilityDuration}s, <span class=\"highlight\">all your bullets immediately apply Silence</span>. Silence prevents targets from using abilities."
+		"upgrade_silencer_active"		"მომდევნო {s:AbilityDuration}წმ-ის განმავლობაში <span class=\"highlight\">ყველა თქვენი ტყვია მყისიერად აჩუმებს</span> სამიზნეებს. გაჩუმებული სამიზნეები უნარებს ვერ იყენებენ."
 
 		//Slowing Bullets
-		"upgrade_slowing_bullets_desc"	"Your bullets build up a <span class=\"highlight\">Movement Slow</span> on enemies."
-		"upgrade_slowing_bullets/modifier_slowing_bullets_proc/modifier_slow_base"					"Slowed"
+		"upgrade_slowing_bullets_desc"	"თქვენი ტყვიები მტრებზე <span class=\"highlight\">მოძრაობის შენელების</span> ეფექტს აგროვებს."
+		"upgrade_slowing_bullets/modifier_slowing_bullets_proc/modifier_slow_base"					"შენელებული"
 
 		//Inhibitor
-		"upgrade_inhibitor_desc"	"Your bullets build up to reduce the target's <span class=\"highlight\">outgoing damage</span> and apply <span class=\"highlight\">healing reduction</span>."
-		"OutgoingDamagePenaltyPercent_label"	"Damage Penalty"
-		"OutgoingDamagePenaltyPercent_postvalue_label"	"Damage Penalty"
+		"upgrade_inhibitor_desc"	"თქვენი ტყვიები აგროვებს ეფექტს, რომელიც ამცირებს სამიზნის <span class=\"highlight\">მიყენებულ ზიანს</span> და <span class=\"highlight\">განკურნებას</span>."
+		"OutgoingDamagePenaltyPercent_label"	"ზიანის შემცირება"
+		"OutgoingDamagePenaltyPercent_postvalue_label"	"ზიანის შემცირება"
 		"OutgoingDamagePenaltyPercent_postfix"	"%"
 
 		//Hunter's Aura
-		"upgrade_bullet_armor_reduction_aura_desc"		"Reduces nearby enemies' <span class=\"highlight\">Bullet Resist and Fire Rate</span>. If there is only one enemy hero nearby, this <span class=\"highlight\">effect is doubled</span>."
+		"upgrade_bullet_armor_reduction_aura_desc"		"ამცირებს ახლომდებარე მტრების <span class=\"highlight\">ტყვიის წინაღობასა და სროლის სიჩქარეს</span>. თუ ახლოს მხოლოდ ერთი მტრის გმირია, ეს <span class=\"highlight\">ეფექტი ორმაგდება</span>."
 
 		//Heroic Aura
-		"upgrade_dps_aura_active_desc"	"Provides <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span> and <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span> to you and nearby allies. <span class=\"highlight\">Minions</span> get double value."
-		"upgrade_dps_aura_desc"			"Provides <span class=\"highlight\">Bullet Resist</span> to nearby friendly units."		
-		"modifier_dps_aura_active"		"Heroic Active"
-		"modifier_dps_aura_player"		"Heroic Firerate"
+		"upgrade_dps_aura_active_desc"	"თქვენ და ახლომდებარე მოკავშირეები მიიღებთ <span class=\"highlight\">{g:citadel_inline_attribute:'MoveSpeed'}</span>-სა და <span class=\"highlight\">{g:citadel_inline_attribute:'FireRate'}</span>-ს. <span class=\"highlight\">მინიონები</span> ორმაგ ეფექტს იღებენ."
+		"upgrade_dps_aura_desc"			"ახლომდებარე მოკავშირე ერთეულებს ენიჭებათ <span class=\"highlight\">ტყვიის წინაღობა</span>."
+		"modifier_dps_aura_active"		"გმირული აქტიური უნარი"
+		"modifier_dps_aura_player"		"გმირული სროლის სიჩქარე"
 
 		//"BonusBaseDamage_label"			"Base Bullet and Melee Damage"
 		"BonusBaseDamage_postfix"		"%"
 
 		//Warp Stone
-		"upgrade_warp_stone_desc"	"<span class=\"highlight\">Teleport</span> straight ahead, gaining <span class=\"highlight\">Bullet Resist</span>."
-		"WarpStoneRange_label"		"Teleport Range"
-		"WarpStoneRange_postvalue_label"		"Teleport Range"
-		"WarpStoneRange_postfix"		"m"
-		"CasterBuffDuration_label"	"Buff Duration"
-		"CasterBuffDuration_postvalue_label"	"Buff Duration"
-		"CasterBuffDuration_postfix"	"s"
+		"upgrade_warp_stone_desc"	"<span class=\"highlight\">ტელეპორტირდით</span> წინ და მიიღეთ <span class=\"highlight\">ტყვიის წინაღობა</span>."
+		"WarpStoneRange_label"		"ტელეპორტირების მანძილი"
+		"WarpStoneRange_postvalue_label"		"ტელეპორტირების მანძილი"
+		"WarpStoneRange_postfix"		"მ"
+		"CasterBuffDuration_label"	"ბაფის ხანგრძლივობა"
+		"CasterBuffDuration_postvalue_label"	"ბაფის ხანგრძლივობა"
+		"CasterBuffDuration_postfix"	"წმ"
 		"CasterSlowPercent_postfix"	"%"
 
 		//Torment Pulse
-		"upgrade_tech_damage_pulse_desc"	"Periodically deals {g:citadel_inline_attribute:'SpiritDamage'} to the closest two enemies nearby."
+		"upgrade_tech_damage_pulse_desc"	"პერიოდულად აყენებს {g:citadel_inline_attribute:'SpiritDamage'}-ს ორ უახლოეს მტერს."
 
 		//Mystic Burst
-		"upgrade_magic_burst_desc"	"Charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, causing abilities dealing more than <span class=\"highlight\">{s:MinimumDamage}</span> damage to deal additional damage."
-		"MagicBurstDamage_label"		"Bonus Damage"
+		"upgrade_magic_burst_desc"	"დროთა განმავლობაში იტენება {g:citadel_inline_attribute:'BonusSpiritDamage'}-ით და აძლიერებს იმ უნარების ზიანს, რომლებიც <span class=\"highlight\">{s:MinimumDamage}</span>-ზე მეტ ზიანს აყენებს."
+		"MagicBurstDamage_label"		"დამატებითი ზიანი"
 
-		"MagicBurstDamage_postvalue_label"		"Bonus Damage"
+		"MagicBurstDamage_postvalue_label"		"დამატებითი ზიანი"
 
 		//Improved Burst Tankbuster
-		"upgrade_magic_shock_desc"	"Charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, causing abilities dealing more than <span class=\"highlight\">{s:MinimumDamage}</span> damage to deal additional damage. <span class=\"highlight\">Ignores Spirit Resistance.</span>"
-		"MagicShockDamage_label"		"Current Health Bonus Damage"
-		"MagicShockDamage_postvalue_label"		"Current Health Bonus Damage"
+		"upgrade_magic_shock_desc"	"დროთა განმავლობაში იტენება {g:citadel_inline_attribute:'BonusSpiritDamage'}-ით და აძლიერებს იმ უნარების ზიანს, რომლებიც <span class=\"highlight\">{s:MinimumDamage}</span>-ზე მეტ ზიანს აყენებს. <span class=\"highlight\">უგულებელყოფს სულის წინააღმდეგობას.</span>"
+		"MagicShockDamage_label"		"მიმდინარე სიცოცხლის დამატებითი ზიანი"
+		"MagicShockDamage_postvalue_label"		"მიმდინარე სიცოცხლის დამატებითი ზიანი"
 		"MagicShockDamage_postfix"	"%"
 
 		//Mystic Reverb
-		"upgrade_tech_bleed_desc" "Imbue an ability with <span class=\"highlight\">Lifesteal</span> and to apply <span class=\"highlight\">slow</span> on a hit target and deal an <span class=\"highlight\">additional percentage of the damage dealt</span> to enemies around the target after a short delay."
+		"upgrade_tech_bleed_desc" "უნარს მიანიჭეთ <span class=\"highlight\">სიცოცხლის მოპარვა</span> და დარტყმისას სამიზნე <span class=\"highlight\">შეანელეთ</span>. მცირე ხნის შემდეგ სამიზნის გარშემო მტრებს <span class=\"highlight\">მიყენებული ზიანის დამატებითი პროცენტი</span> მიაყენეთ."
 	
 		//Toxic Bullets
-		"upgrade_toxic_bullets_desc"	"Your bullets build up a <span class=\"highlight\">Bleed</span> on enemies, causing them to lose a <span class=\"highlight\">percentage</span> of their <span class=\"highlight\">Max Health</span> over time. Also reduces <span class=\"highlight\">Incoming Healing</span> on the bleeding target."
-		"upgrade_toxic_bullets_buildup"					"Toxic building..."
-		"upgrade_bleeding_bullets_buildup"				"Serrated building..."
-		"modifier_item_burning_bullets_damageovertime" 	"Bleeding"
-		"upgrade_hemorrhage/modifier_item_hemorrhage/modifier_hemorrhage" "Bleeding"
+		"upgrade_toxic_bullets_desc"	"თქვენი ტყვიები მტრებზე <span class=\"highlight\">სისხლდენას</span> აგროვებს, რის შედეგადაც მათ დროთა განმავლობაში <span class=\"highlight\">მაქსიმალური სიცოცხლის</span> გარკვეული <span class=\"highlight\">პროცენტი</span> აკლდებათ. ასევე ამცირებს სისხლმდენი სამიზნის <span class=\"highlight\">მიღებულ განკურნებას</span>."
+		"upgrade_toxic_bullets_buildup"					"ტოქსინის დაგროვება..."
+		"upgrade_bleeding_bullets_buildup"				"კბილანა დაგროვება..."
+		"modifier_item_burning_bullets_damageovertime" 	"სისხლდენა"
+		"upgrade_hemorrhage/modifier_item_hemorrhage/modifier_hemorrhage" "სისხლდენა"
 
 		// Weighted Shots
-		"upgrade_weighted_shots_desc"	"Your bullets build up a <span class=\"highlight\">Movement Slow</span> on enemies."
+		"upgrade_weighted_shots_desc"	"თქვენი ტყვიები მტრებზე <span class=\"highlight\">მოძრაობის შენელების</span> ეფექტს აგროვებს."
 		//"upgrade_slowing_bullets/modifier_slowing_bullets_proc/modifier_slow_base"					"Slowed"
 
 		//Spiritual Overflow
-		"upgrade_tech_overflow_desc"	"Gain bonus <span class=\"highlight\">Fire Rate</span>, <span class=\"highlight\">Spirit Power</span> and <span class=\"highlight\">Spirit Lifesteal</span> by <span class=\"highlight\">charging up</span> when shooting heroes."
-		"modifier_tech_overflow_building" "Spiritual Overflow Building..."
+		"upgrade_tech_overflow_desc"	"გმირებზე სროლისას <span class=\"highlight\">მუხტის დაგროვებით</span> მიიღეთ დამატებითი <span class=\"highlight\">სროლის სიჩქარე</span>, <span class=\"highlight\">სულის ძალა</span> და <span class=\"highlight\">სულის სიცოცხლის მოპარვა</span>."
+		"modifier_tech_overflow_building" "სულიერი მოზღვავების მუხტის დაგროვება..."
 
-		"OverflowTechPower_label"		"Spirit Power"
+		"OverflowTechPower_label"		"სულის ძალა"
 
-		"OverflowTechPower_postvalue_label"		"Spirit Power"
+		"OverflowTechPower_postvalue_label"		"სულის ძალა"
 		"OverflowBonusDamage_postfix"	"%"
 
 		//Ricochet
-		"upgrade_ricochet_desc"		"Your bullets will <span class=\"highlight\">ricochet</span> on enemies near your target, <span class=\"highlight\">applying any bullet procs</span> and <span class=\"highlight\">dealing a percentage of the original damage.</span>"
-		"RicochetTargetsTooltipOnly_label"			"Ricochet Targets"
-		"RicochetTargetsTooltipOnly_postvalue_label"			"Ricochet Targets"
-		"RicochetDamagePercent_label"					"Ricochet Damage"
-		"RicochetDamagePercent_postvalue_label"					"Ricochet Damage"
+		"upgrade_ricochet_desc"		"თქვენი ტყვიები სამიზნესთან ახლოს მყოფ მტრებზე <span class=\"highlight\">რიკოშეტით გადახტება</span>, <span class=\"highlight\">ტყვიის ყველა დამატებით ეფექტს ააქტიურებს</span> და <span class=\"highlight\">თავდაპირველი ზიანის გარკვეულ პროცენტს აყენებს</span>."
+		"RicochetTargetsTooltipOnly_label"			"რიკოშეტის სამიზნეები"
+		"RicochetTargetsTooltipOnly_postvalue_label"			"რიკოშეტის სამიზნეები"
+		"RicochetDamagePercent_label"					"რიკოშეტის ზიანი"
+		"RicochetDamagePercent_postvalue_label"					"რიკოშეტის ზიანი"
 		"RicochetDamagePercent_postfix"					"%"
-		"RicochetRadius_label"							"Ricochet Range"
-		"RicochetRadius_postvalue_label"							"Ricochet Range"
-		"RicochetRadius_postfix"							"m"
+		"RicochetRadius_label"							"რიკოშეტის მანძილი"
+		"RicochetRadius_postvalue_label"							"რიკოშეტის მანძილი"
+		"RicochetRadius_postfix"							"მ"
 
-		"ModelScaleGrowthTooltip_label"					"Model Scale"
-		"ModelScaleGrowthTooltip_postvalue_label"					"Model Scale"
+		"ModelScaleGrowthTooltip_label"					"მოდელის ზომა"
+		"ModelScaleGrowthTooltip_postvalue_label"					"მოდელის ზომა"
 		"ModelScaleGrowthTooltip_postfix"					"%"
 
-		"ShrinkDuration_label"					"Shrink Duration"
-		"ShrinkDuration_postvalue_label"					"Shrink Duration"
-		"ShrinkDuration_postfix"					"s"
+		"ShrinkDuration_label"					"დაპატარავების ხანგრძლივობა"
+		"ShrinkDuration_postvalue_label"					"დაპატარავების ხანგრძლივობა"
+		"ShrinkDuration_postfix"					"წმ"
 		
 		"BonusBaseHealth_prefix"					"+"
-		"BonusBaseHealth_label"					"Base Health"
-		"BonusBaseHealth_postvalue_label"					"Base Health"
+		"BonusBaseHealth_label"					"საბაზისო სიცოცხლე"
+		"BonusBaseHealth_postvalue_label"					"საბაზისო სიცოცხლე"
 		"BonusBaseHealth_postfix"					"%"
 
 		//Close Quarters
-		"upgrade_close_range_desc"	"Deal additional <span class=\"highlight\">Weapon Damage</span> when in <span class=\"highlight\">close range</span> to your target."
-		"upgrade_close_quarter_combat/modifier_cqc_proc/modifier_slow_base"			"Slowed"
+		"upgrade_close_range_desc"	"სამიზნესთან <span class=\"highlight\">ახლოს ყოფნისას</span> მიაყენეთ დამატებითი <span class=\"highlight\">იარაღის ზიანი</span>."
+		"upgrade_close_quarter_combat/modifier_cqc_proc/modifier_slow_base"			"შენელებული"
 
 		//Long Range
-		"upgrade_long_range_desc"	"Deal additional <span class=\"highlight\">Weapon Damage</span> when <span class=\"highlight\">beyond a minimum distance</span> from your target."
+		"upgrade_long_range_desc"	"მიაყენეთ დამატებითი <span class=\"highlight\">იარაღის ზიანი</span>, როცა სამიზნისგან <span class=\"highlight\">გარკვეულ მინიმალურ მანძილზე შორს</span> ხართ."
 
 		//Mystic Shot
-		"upgrade_crackshot_desc"	"Your next bullet deals bonus {g:citadel_inline_attribute:'SpiritDamage'}."
+		"upgrade_crackshot_desc"	"თქვენი შემდეგი ტყვია დამატებით {g:citadel_inline_attribute:'SpiritDamage'}-ს აყენებს."
 		"ProcBonusMagicDamage_prefix"	"{s:sign}"
-		"ProcBonusMagicDamage_label"	"Spirit Damage"
+		"ProcBonusMagicDamage_label"	"სულის ზიანი"
 
-		"ProcBonusMagicDamage_postvalue_label"	"Spirit Damage"
+		"ProcBonusMagicDamage_postvalue_label"	"სულის ზიანი"
 
 		//Ethereal Bullets
-		"upgrade_ethereal_bullets_desc"	"Your imbued ability charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'}, and <span class=\"highlight\">reloads bullets</span> on use. Until your next reload, your <span class=\"highlight\">bullets deal {g:citadel_inline_attribute:'BonusSpiritDamage'}</span> based on your Spirit Power."
-		"BulletsBonusMagicDamage_label"	"Base Bullet Damage"
-		"BulletsBonusMagicDamage_postvalue_label"	"Base Bullet Damage"
+		"upgrade_ethereal_bullets_desc"	"გაძლიერებული უნარი დროთა განმავლობაში იტენება {g:citadel_inline_attribute:'BonusSpiritDamage'}-ითა და {g:citadel_inline_attribute:'BonusFireRate'}-ით, გამოყენებისას კი <span class=\"highlight\">ტყვიებს გადატენის</span>. მომდევნო გადატენვამდე თქვენი <span class=\"highlight\">ტყვიები {g:citadel_inline_attribute:'BonusSpiritDamage'}-ს აყენებს</span>, რაც სულის ძალაზეა დამოკიდებული."
+		"BulletsBonusMagicDamage_label"	"საბაზისო ტყვიის ზიანი"
+		"BulletsBonusMagicDamage_postvalue_label"	"საბაზისო ტყვიის ზიანი"
 		"BulletsBonusMagicDamage_prefix"	"+"
 		"BulletsBonusMagicDamage_postfix"	"%"
 
 		//Restorative Shot
-		"upgrade_medic_bullets_desc"	"Your next bullet will <span class=\"highlight\">heal</span> you based on what target you hit."
-		"HealFromHero_label"	"Healing From Heroes"
-		"HealFromHero_postvalue_label"	"Healing From Heroes"
-		"HealFromNPC_label"	 "Healing From NPCs / Orbs"
+		"upgrade_medic_bullets_desc"	"თქვენი შემდეგი ტყვია <span class=\"highlight\">გკურნავთ</span> იმის მიხედვით, თუ რას მოხვდება."
+		"HealFromHero_label"	"გმირებისგან განკურნება"
+		"HealFromHero_postvalue_label"	"გმირებისგან განკურნება"
+		"HealFromNPC_label"	 "NPC-ებისგან / ორბებისგან განკურნება"
 
-		"HealFromNPC_postvalue_label"	 "Healing From NPCs / Orbs"
+		"HealFromNPC_postvalue_label"	 "NPC-ებისგან / ორბებისგან განკურნება"
 
 		//Point Blank
-		"upgrade_close_quarter_combat_desc"	"When in <span class=\"highlight\">close range</span> to your target, gain <span class=\"highlight\">Weapon Damage</span> and your bullets apply a <span class=\"highlight\">Movement Slow</span>."
+		"upgrade_close_quarter_combat_desc"	"სამიზნესთან <span class=\"highlight\">ახლოს ყოფნისას</span> მიიღეთ <span class=\"highlight\">იარაღის ზიანი</span> და თქვენი ტყვიებით მტრები <span class=\"highlight\">შენელდებიან</span>."
 
 		//Headshot Booster
-		"upgrade_headshot_booster_desc"		"Your next <span class=\"highlight\">headshot</span> against an enemy Hero deals {g:citadel_inline_attribute:'BonusWeaponDamage'}."
+		"upgrade_headshot_booster_desc"		"მტრის გმირზე თქვენი შემდეგი <span class=\"highlight\">თავში მოხვედრილი გასროლა</span> დამატებით {g:citadel_inline_attribute:'BonusWeaponDamage'}-ს აყენებს."
 
 		//Weakening Headshot
-		"upgrade_headshot_booster2_desc"		"Landing a <span class=\"highlight\">Headshot</span> reduces their <span class=\"highlight\">Bullet Resist</span>."
+		"upgrade_headshot_booster2_desc"		"<span class=\"highlight\">თავში მოხვედრილი გასროლა</span> სამიზნის <span class=\"highlight\">ტყვიის წინაღობას</span> ამცირებს."
 
 		//Sharpshooter
-		"upgrade_sharpshooter_desc"				"Deal additional <span class=\"highlight\">Weapon Damage</span> when <span class=\"highlight\">beyond a minimum distance</span> from your target."
+		"upgrade_sharpshooter_desc"				"მიაყენეთ დამატებითი <span class=\"highlight\">იარაღის ზიანი</span>, როცა სამიზნისგან <span class=\"highlight\">გარკვეულ მინიმალურ მანძილზე შორს</span> ხართ."
 
 		//Headhunter
-		"upgrade_headhunter_desc"	"Your next <span class=\"highlight\">headshot</span> against an enemy Hero deals {g:citadel_inline_attribute:'BonusWeaponDamage'}, {g:citadel_inline_attribute:'Heal'} you, and briefly grants {g:citadel_inline_attribute:'BonusMoveSpeed'}."
-		"HealPercentPerHeadshot_label"		"Heal Per Headshot"
-		"HealPercentPerHeadshot_postvalue_label"		"Heal Per Headshot"
+		"upgrade_headhunter_desc"	"მტრის გმირზე თქვენი შემდეგი <span class=\"highlight\">თავში მოხვედრილი გასროლა</span> დამატებით {g:citadel_inline_attribute:'BonusWeaponDamage'}-ს აყენებს, {g:citadel_inline_attribute:'Heal'}-ით გკურნავთ და მცირე ხნით {g:citadel_inline_attribute:'BonusMoveSpeed'}-ს გაძლევთ."
+		"HealPercentPerHeadshot_label"		"განკურნება თავში მოხვედრილი გასროლით"
+		"HealPercentPerHeadshot_postvalue_label"		"განკურნება თავში მოხვედრილი გასროლით"
 		"HealPercentPerHeadshot_postfix"	"%"
-		"BaseHealOnHeadshot_label"			"Heal Per Headshot"
-		"BaseHealOnHeadshot_postvalue_label"			"Heal Per Headshot"
+		"BaseHealOnHeadshot_label"			"განკურნება თავში მოხვედრილი გასროლით"
+		"BaseHealOnHeadshot_postvalue_label"			"განკურნება თავში მოხვედრილი გასროლით"
 
 		//Spellslinger Headshots
-		"upgrade_spellslinger_headshots_part1_desc"	"Your bullets apply a debuff that reduces the <span class=\"highlight\">Spirit Resist</span> of the target and grants you and your allies <span class=\"highlight\">Spirit Lifesteal</span> against them."
-		"upgrade_spellslinger_headshots_part2_desc"	"Landing <span class=\"highlight\">headshots</span> against the target reduces their <span class=\"highlight\">Spirit Resist</span> further."
-		"SpiritPowerGainPct_label"				"Spirit Power"
-		"SpiritPowerGainPct_postvalue_label"				"Spirit Power"
+		"upgrade_spellslinger_headshots_part1_desc"	"თქვენი ტყვიები სამიზნის <span class=\"highlight\">სულის წინააღმდეგობას</span> ამცირებს და თქვენ და მოკავშირეებს მის წინააღმდეგ <span class=\"highlight\">სულის სიცოცხლის მოპარვას</span> გაძლევთ."
+		"upgrade_spellslinger_headshots_part2_desc"	"სამიზნისთვის <span class=\"highlight\">თავში მოხვედრა</span> მის <span class=\"highlight\">სულის წინააღმდეგობას</span> კიდევ უფრო ამცირებს."
+		"SpiritPowerGainPct_label"				"სულის ძალა"
+		"SpiritPowerGainPct_postvalue_label"				"სულის ძალა"
 		"SpiritPowerGainPct_postfix"			"%"
-		"SpellSlingerHeadshots_SpiritShredPerStack_label"		"Spirit Resist on Headshot"
-		"SpellSlingerHeadshots_SpiritShredPerStack_postvalue_label"		"Spirit Resist on Headshot"
+		"SpellSlingerHeadshots_SpiritShredPerStack_label"		"სულის წინააღმდეგობის შემცირება თავში მოხვედრისას"
+		"SpellSlingerHeadshots_SpiritShredPerStack_postvalue_label"		"სულის წინააღმდეგობის შემცირება თავში მოხვედრისას"
 		"SpellSlingerHeadshots_SpiritShredPerStack_postfix"	"%"
 
 		//Crippling Headshot
-		"upgrade_banshee_slugs_headshots_desc"	"Landing a <span class=\"highlight\">Headshot</span> will reduce their <span class=\"highlight\">Bullet, Spirit Resist, and Incoming Healing</span>."
+		"upgrade_banshee_slugs_headshots_desc"	"<span class=\"highlight\">თავში მოხვედრილი გასროლა</span> ამცირებს სამიზნის <span class=\"highlight\">ტყვიისა და სულის წინააღმდეგობას და მიღებულ განკურნებას</span>."
 
 		//Berserker
-		"upgrade_berserker_desc"		"Your <span class=\"highlight\">Weapon Damage</span> increases as you take sustained damage."
+		"upgrade_berserker_desc"		"მიღებული უწყვეტი ზიანის შესაბამისად იზრდება თქვენი <span class=\"highlight\">იარაღის ზიანი</span>."
 
 		//Frenzy
-		"upgrade_fervor_passive"	"While you are <span class=\"highlight\">below {s:LowHealthThreshold}% health</span>, you gain stat bonuses for a duration and existing debuffs on you are reduced."
+		"upgrade_fervor_passive"	"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:LowHealthThreshold}%-ზე ნაკლებია</span>, გარკვეული ხნით მახასიათებლების ბონუსებს იღებთ და თქვენზე მოქმედი დებაფების ხანგრძლივობა მცირდება."
 		"FervorTechResist_postfix"  "%"
-		"modifier_fervor_aura_active"		"Frenzied"
-		"FervorBulletResist_label"		"Bullet Resist"
-		"FervorBulletResist_postvalue_label"		"Bullet Resist"
+		"modifier_fervor_aura_active"		"გახელებული"
+		"FervorBulletResist_label"		"ტყვიის წინაღობა"
+		"FervorBulletResist_postvalue_label"		"ტყვიის წინაღობა"
 		"FervorBulletResist_prefix"		"+"
 		"FervorBulletResist_postfix"	"%"
 
 		//Soul Shredder Bullets
-		"upgrade_tech_defense_shredders_desc"	"Your bullets apply a debuff that reduces the <span class=\"highlight\">Spirit Resist</span> of the target and grants you and your allies <span class=\"highlight\">Spirit Lifesteal</span> against them."
-		"ShreddersTechAmp_label"				"Spirit Amp"
-		"ShreddersTechAmp_postvalue_label"				"Spirit Amp"
+		"upgrade_tech_defense_shredders_desc"	"თქვენი ტყვიები სამიზნის <span class=\"highlight\">სულის წინააღმდეგობას</span> ამცირებს და თქვენ და მოკავშირეებს მის წინააღმდეგ <span class=\"highlight\">სულის სიცოცხლის მოპარვას</span> გაძლევთ."
+		"ShreddersTechAmp_label"				"სულის გაძლიერება"
+		"ShreddersTechAmp_postvalue_label"				"სულის გაძლიერება"
 		"ShreddersTechAmp_postfix"			"%"
 
 		//Hollow Point Ward
-		"upgrade_hollow_point_rounds_desc"				"When you are <span class=\"highlight\">above {s:LifeThreshold}% health</span>, deal additional <span class=\"highlight\">Weapon Damage</span> and your bullets reduce enemy <span class=\"highlight\">Bullet Resist</span>."
+		"upgrade_hollow_point_rounds_desc"				"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:LifeThreshold}%-ზე მეტია</span>, მიაყენეთ დამატებითი <span class=\"highlight\">იარაღის ზიანი</span> და თქვენი ტყვიებით შეამცირეთ მტრის <span class=\"highlight\">ტყვიის წინაღობა</span>."
 
 		// Pristine Emblem
-		"upgrade_pristine_emblem_desc"	"Your attacks have additional <span class=\"highlight\">Weapon Damage</span> against <span class=\"highlight\">enemies above {s:EnemyLifeThreshold}% health</span>."
-		"BaseAttackDamagePercentBonus_label"	"Weapon Damage"
-		"BaseAttackDamagePercentBonus_postvalue_label"	"Weapon Damage"
+		"upgrade_pristine_emblem_desc"	"თქვენი შეტევები დამატებით <span class=\"highlight\">იარაღის ზიანს</span> აყენებს <span class=\"highlight\">{s:EnemyLifeThreshold}%-ზე მეტი სიცოცხლის მქონე მტრებს</span>."
+		"BaseAttackDamagePercentBonus_label"	"იარაღის ზიანი"
+		"BaseAttackDamagePercentBonus_postvalue_label"	"იარაღის ზიანი"
 		"BaseAttackDamagePercentBonus_prefix"	"+"
 		"BaseAttackDamagePercentBonus_postfix"	"%"
 
 		//Disarming Bullets
 
 		//Glass Cannon
-		"upgrade_glass_cannon_desc"		"Each hero kill grants <span class=\"highlight\">permanent Fire Rate</span> (up to a max of {s:MaxStacks} times). Death results in the loss of 1 stack."
-		"GlassCannon_SlowPercent_label"		"Bullet Slow Proc"
-		"GlassCannon_SlowPercent_postvalue_label"		"Bullet Slow Proc"
+		"upgrade_glass_cannon_desc"		"თითოეული გმირის მოკვლა გაძლევთ <span class=\"highlight\">სროლის მუდმივ სიჩქარეს</span> (მაქსიმუმ {s:MaxStacks} დაგროვებამდე). სიკვდილისას 1 დაგროვება იკარგება."
+		"GlassCannon_SlowPercent_label"		"ტყვიით შენელება"
+		"GlassCannon_SlowPercent_postvalue_label"		"ტყვიით შენელება"
 		"GlassCannon_SlowPercent_postfix"	"%"
 		"GlassCannon_SlowPercent_prefix"	"+"
-		"upgrade_glass_cannon_plus1"		"Glass Cannon +1"
+		"upgrade_glass_cannon_plus1"		"შუშის ქვემეხი +1"
 
 		//Fury Trance
-		"upgrade_fury_trance_active"	"Grants <span class=\"highlight\">Fire Rate</span>, <span class=\"highlight\">Spirit Resistance</span> and <span class=\"highlight\">Move Speed</span>, and removes the <span class=\"highlight\">Move Speed</span> penalty while shooting, but <span class=\"highlight\">Silences</span> you and <span class=\"highlight\">disables stamina usage and regeneration</span>."
+		"upgrade_fury_trance_active"	"გაძლევთ <span class=\"highlight\">სროლის სიჩქარეს</span>, <span class=\"highlight\">სულის წინააღმდეგობასა</span> და <span class=\"highlight\">მოძრაობის სიჩქარეს</span>, ხოლო სროლისას <span class=\"highlight\">მოძრაობის სიჩქარის ჯარიმას</span> გიხსნით. თუმცა <span class=\"highlight\">გაჩუმებთ</span> და <span class=\"highlight\">გამძლეობის გამოყენებასა და აღდგენას გიზღუდავთ</span>."
 
 		//Vampiric Burst
-		"upgrade_surging_power_active"	"Grants <span class=\"highlight\">Lifesteal</span>, <span class=\"highlight\">Fire Rate</span>, and <span class=\"highlight\">Ammo</span>. This added Ammo is not limited by your max magazine size."
-		"ActiveBonusLifesteal_label"		"Bullet Lifesteal"
-		"ActiveBonusLifesteal_postvalue_label"		"Bullet Lifesteal"
+		"upgrade_surging_power_active"	"გაძლევთ <span class=\"highlight\">სიცოცხლის მოპარვას</span>, <span class=\"highlight\">სროლის სიჩქარესა</span> და <span class=\"highlight\">ტყვიებს</span>. დამატებული ტყვიების რაოდენობა მჭიდის მაქსიმალური ზომით შეზღუდული არ არის."
+		"ActiveBonusLifesteal_label"		"ტყვიებით სიცოცხლის მოპარვა"
+		"ActiveBonusLifesteal_postvalue_label"		"ტყვიებით სიცოცხლის მოპარვა"
 		"ActiveBonusLifesteal_postfix"	"%"
 
 		//Siphon Bullets
-		"upgrade_siphon_bullets_desc_passive2"	"Your bullets temporarily <span class=\"highlight\">steal Max HP</span> from enemies. Enemies regain their stolen health when the debuff expires."
-		"HealthSteal_label"						"Max HP Steal Per Bullet"
-		"HealthSteal_postvalue_label"			"Max HP Steal Per Bullet"
-		"SiphonBullets_HealthStealPctHero_label"			"Max HP Steal"
-		"SiphonBullets_HealthStealPctHero_postvalue_label"	"Max HP Steal"
+		"upgrade_siphon_bullets_desc_passive2"	"თქვენი ტყვიები მტრებს დროებით <span class=\"highlight\">მაქსიმალურ სიცოცხლეს ართმევს</span>. დებაფის დასრულებისას მოპარული სიცოცხლე მტერს უბრუნდება."
+		"HealthSteal_label"						"მაქსიმალური სიცოცხლის მოპარვა თითო ტყვიაზე"
+		"HealthSteal_postvalue_label"			"მაქსიმალური სიცოცხლის მოპარვა თითო ტყვიაზე"
+		"SiphonBullets_HealthStealPctHero_label"			"მაქსიმალური სიცოცხლის მოპარვა"
+		"SiphonBullets_HealthStealPctHero_postvalue_label"	"მაქსიმალური სიცოცხლის მოპარვა"
 		"SiphonBullets_HealthStealPctHero_postfix"			"%"
 
 		//Overdrive Clip
-		"BonusReloadSpeed_label"						"Reload Time"
-		"BonusReloadSpeed_postvalue_label"						"Reload Time"
+		"BonusReloadSpeed_label"						"გადატენვის დრო"
+		"BonusReloadSpeed_postvalue_label"						"გადატენვის დრო"
 		"BonusReloadSpeed_Postfix"						"%"
-		"OverdriveClipDuration_Postfix"					"s"
+		"OverdriveClipDuration_Postfix"					"წმ"
 
 		//Burst Fire Actuator
 		"BurstFireShotsFromClipPercent_Postfix"			"%"
-		"BonusHeadshotDamage_label"						"Bonus Headshot Damage"
-		"BonusHeadshotDamage_postvalue_label"						"Bonus Headshot Damage"
+		"BonusHeadshotDamage_label"						"დამატებითი ზიანი თავში მოხვედრისას"
+		"BonusHeadshotDamage_postvalue_label"						"დამატებითი ზიანი თავში მოხვედრისას"
 		"BonusHeadshotDamage_postfix"					"%"
 		"BaseBonusWeaponPower_prefix"					"+"
 
 		//Lifestrike
-		"upgrade_boxing_glove_desc"						"Your <span class=\"highlight\">Melee Attack</span> applies <span class=\"highlight\">Movement Slow</span> and <span class=\"highlight\">heals you</span> for a percentage of the <span class=\"highlight\">Melee Damage</span> dealt plus a fixed amount. <span class=\"diminish\"><br><br>This heal is {s:NonHeroHealPct}% effective vs non-heroes. <br>Cooldown is {s:LightMeleeCooldownMult}x as long for Light Melee hits.</span>"
+		"upgrade_boxing_glove_desc"						"თქვენი <span class=\"highlight\">ახლო ბრძოლის შეტევა</span> მტერს <span class=\"highlight\">ანელებს</span> და <span class=\"highlight\">გკურნავთ</span> მიყენებული <span class=\"highlight\">ახლო ბრძოლის ზიანის</span> პროცენტისა და ფიქსირებული ოდენობის მიხედვით. <span class=\"diminish\"><br><br>ეს განკურნება არა-გმირებზე {s:NonHeroHealPct}%-ით ეფექტურია. <br>მსუბუქი ახლო ბრძოლის დარტყმებისას ქულდაუნი {s:LightMeleeCooldownMult}-ჯერ ხანგრძლივია.</span>"
 		"BonusMeleeSpeed_prefix"						"+"
 		"BonusMeleeSpeed_postfix"						"%"
-		"DisarmDuration_label"							"Disarm Duration"
-		"DisarmDuration_postvalue_label"							"Disarm Duration"
-		"DisarmDuration_postfix"						"s"
-		"LifestealHeal_label"				"Heal on Melee Hit"
-		"LifestealHeal_postvalue_label"				"Heal on Melee Hit"
-		"LifestealHealPercent_label"				"Melee Hit Heal"
-		"LifestealHealPercent_postvalue_label"				"Melee Hit Heal"
+		"DisarmDuration_label"							"განიარაღების ხანგრძლივობა"
+		"DisarmDuration_postvalue_label"							"განიარაღების ხანგრძლივობა"
+		"DisarmDuration_postfix"						"წმ"
+		"LifestealHeal_label"				"განკურნება ახლო ბრძოლის დარტყმისას"
+		"LifestealHeal_postvalue_label"				"განკურნება ახლო ბრძოლის დარტყმისას"
+		"LifestealHealPercent_label"				"განკურნება ახლო ბრძოლის დარტყმისას"
+		"LifestealHealPercent_postvalue_label"				"განკურნება ახლო ბრძოლის დარტყმისას"
 		"LifestealHealPercent_postfix"				"%"
 
-		"MeleeLifesteal_label"				"Melee Lifesteal"
-		"MeleeLifesteal_postvalue_label"				"Melee Lifesteal"
+		"MeleeLifesteal_label"				"ახლო ბრძოლით სიცოცხლის მოპარვა"
+		"MeleeLifesteal_postvalue_label"				"ახლო ბრძოლით სიცოცხლის მოპარვა"
 		"MeleeLifesteal_postfix"				"%"
 
 
 
 		//Belt-Fed Magazine
-		"SpinUpTime_postfix"							"s"
+		"SpinUpTime_postfix"							"წმ"
 		"InitialFireRateDecrease_prefix"				"-"
 		"InitialFireRateDecrease_postfix"				"%"
 		"MaxFireRateIncrease_prefix"					"+"
 		"MaxFireRateIncrease_postfix"							"%"
-		"BonusReloadTime_postfix"						"s"
+		"BonusReloadTime_postfix"						"წმ"
 
 		//Stabilizing Tripod
 		"StationaryRecoilReduction_postfix"					"%"
@@ -305,111 +305,111 @@
 		"CasterHealthPercent_postfix"					"%"
 
 		//Burst Fire
-		"upgrade_burst_fire_desc"						"Briefly gain <span class=\"highlight\">Fire Rate</span> and <span class=\"highlight\">Move Speed</span> when one of your bullets hits a hero."
+		"upgrade_burst_fire_desc"						"როცა თქვენი ტყვია გმირს მოხვდება, მცირე ხნით მიიღებთ <span class=\"highlight\">სროლის სიჩქარესა</span> და <span class=\"highlight\">მოძრაობის სიჩქარეს</span>."
 
 		//Intensifying Magazine
-		"upgrade_intensifying_clip_desc"				"Increases <span class=\"highlight\">Weapon Damage</span> as you continuously fire your weapon."
-		"BaseAttackDamagePercentAtMaxDuration_label"	"Max Weapon Damage"
-		"BaseAttackDamagePercentAtMaxDuration_postvalue_label"	"Max Weapon Damage"
+		"upgrade_intensifying_clip_desc"				"უწყვეტი სროლისას იზრდება თქვენი <span class=\"highlight\">იარაღის ზიანი</span>."
+		"BaseAttackDamagePercentAtMaxDuration_label"	"იარაღის მაქსიმალური ზიანი"
+		"BaseAttackDamagePercentAtMaxDuration_postvalue_label"	"იარაღის მაქსიმალური ზიანი"
 		"BaseAttackDamagePercentAtMaxDuration_postfix"		"%"
-		"ShootDurationForMax_label"						"Time for Max Damage"
-		"ShootDurationForMax_postvalue_label"						"Time for Max Damage"
-		"ShootDurationForMax_postfix"							"s"
+		"ShootDurationForMax_label"						"მაქსიმალური ზიანის მისაღწევი დრო"
+		"ShootDurationForMax_postvalue_label"						"მაქსიმალური ზიანის მისაღწევი დრო"
+		"ShootDurationForMax_postfix"							"წმ"
 		
 		//Escalating Resilience
-		"upgrade_reinforcing_casings_desc"    "Grants <span class=\"highlight\">Bullet Resist</span> when your bullets hit a hero. <span class=\"highlight\">Each shot can only grant one stack.</span>"
-		"MaxArmorStacks_label"				"Max Bullet Resist"
-		"MaxArmorStacks_postvalue_label"				"Max Bullet Resist"
+		"upgrade_reinforcing_casings_desc"    "როცა თქვენი ტყვია გმირს მოხვდება, მიიღებთ <span class=\"highlight\">ტყვიის წინაღობას</span>. <span class=\"highlight\">თითო გასროლა მხოლოდ ერთ დაგროვებას გაძლევთ.</span>"
+		"MaxArmorStacks_label"				"ტყვიის მაქსიმალური წინაღობა"
+		"MaxArmorStacks_postvalue_label"				"ტყვიის მაქსიმალური წინაღობა"
 		"MaxArmorStacks_postfix"				"%"
-		"BulletResistPerStack_label"				"Bullet Resist per Stack"
-		"BulletResistPerStack_postvalue_label"				"Bullet Resist per Stack"
+		"BulletResistPerStack_label"				"ტყვიის წინაღობა თითო დაგროვებაზე"
+		"BulletResistPerStack_postvalue_label"				"ტყვიის წინაღობა თითო დაგროვებაზე"
 		"BulletResistPerStack_postfix"			"%"
-		"BulletResistDuration_label"				"Stack Duration"
-		"BulletResistDuration_postvalue_label"				"Stack Duration"
-		"BulletResistDuration_postfix"			"s"
+		"BulletResistDuration_label"				"დაგროვების ხანგრძლივობა"
+		"BulletResistDuration_postvalue_label"				"დაგროვების ხანგრძლივობა"
+		"BulletResistDuration_postfix"			"წმ"
 
 		//Lucky Shot
-		"upgrade_critshot_desc"				"Your bullets have a chance to be empowered, causing them to deal <span class=\"highlight\">bonus weapon damage</span> on hit.<br><span class=\"diminish\">Bonus damage cannot Crit.</span>"
+		"upgrade_critshot_desc"				"თქვენს ტყვიებს აქვთ გაძლიერების შანსი, რის შედეგადაც დარტყმისას <span class=\"highlight\">დამატებით იარაღის ზიანს</span> აყენებენ.<br><span class=\"diminish\">დამატებითი ზიანი კრიტიკული ვერ იქნება.</span>"
 		"CritDamagePercent_prefix"			"+"
-		"CritDamagePercent_label"			"Bonus Weapon Damage"
-		"CritDamagePercent_postvalue_label"			"Bonus Weapon Damage"
+		"CritDamagePercent_label"			"დამატებითი იარაღის ზიანი"
+		"CritDamagePercent_postvalue_label"			"დამატებითი იარაღის ზიანი"
 		"CritDamagePercent_postfix"			"%"
 
 		//Veil Walker
-		"upgrade_veil_walker_desc"			"Walking through a <span class=\"highlight\">cosmic veil</span> grants you <span class=\"highlight\">Stealth</span>, <span class=\"highlight\">Heal</span> and increased <span class=\"highlight\">Move Speed</span>."
-		"VeilWalker_MoveSpeed_label"			"Invis Move Speed"
-		"VeilWalker_MoveSpeed_postvalue_label"			"Invis Move Speed"
-		"VeilWalker_MoveSpeed_postfix"		"m"
-		"VeilWalker_Heal_label"			"Heal"
-		"VeilWalker_Heal_postvalue_label"			"Heal"
+		"upgrade_veil_walker_desc"			"<span class=\"highlight\">კოსმოსურ ფარდელში</span> გავლისას მიიღებთ <span class=\"highlight\">უხილავობას</span>, <span class=\"highlight\">განკურნებასა</span> და გაზრდილ <span class=\"highlight\">მოძრაობის სიჩქარეს</span>."
+		"VeilWalker_MoveSpeed_label"			"უხილავობისას მოძრაობის სიჩქარე"
+		"VeilWalker_MoveSpeed_postvalue_label"			"უხილავობისას მოძრაობის სიჩქარე"
+		"VeilWalker_MoveSpeed_postfix"		"მ"
+		"VeilWalker_Heal_label"			"განკურნება"
+		"VeilWalker_Heal_postvalue_label"			"განკურნება"
 		"VeilWalker_Heal_postfix"		""
 
 		//Glass Cannon2
-		"upgrade_glass_cannon2_desc"		"Each hero kill grants <span class=\"highlight\">permanent Weapon Damage</span> (up to a max of {s:MaxStacks} times). Death results in the loss of 1 stack."
+		"upgrade_glass_cannon2_desc"		"თითოეული გმირის მოკვლა გაძლევთ <span class=\"highlight\">იარაღის მუდმივ ზიანს</span> (მაქსიმუმ {s:MaxStacks} დაგროვებამდე). სიკვდილისას 1 დაგროვება იკარგება."
 
 		//"upgrade_split_shot"					"Split Shot"
-		"upgrade_split_shot_desc"			"Make your weapon fire <span class=\"highlight\">multishot</span>. <br><br> Hitting more than one Hero per attack will grant a <span class=\"highlight\">stacking weapon damage bonus</span>. <br><br><span class=\"diminish\">Targets can only be hit once per multishot.</span>"
-		"upgrade_split_shot_desc_02"		"Splitshot Multi-Hit Bonus"
-		"SpecialShotsBonusFireRate_label"	"Fire Rate During Multishots"
-		"SpecialShotsBonusFireRate_postvalue_label"	"Fire Rate During Multishots"
+		"upgrade_split_shot_desc"			"თქვენი იარაღი <span class=\"highlight\">რამდენიმე ტყვიას ერთად ისვრის</span>. <br><br>თუ ერთი შეტევით ერთზე მეტ გმირს მოხვდებით, მიიღებთ <span class=\"highlight\">იარაღის ზიანის დაგროვებად ბონუსს</span>. <br><br><span class=\"diminish\">თითოეული სამიზნე მრავალჯერადი გასროლით მხოლოდ ერთხელ ზიანდება.</span>"
+		"upgrade_split_shot_desc_02"		"მრავალჯერადი გასროლის დამატებითი მოხვედრის ბონუსი"
+		"SpecialShotsBonusFireRate_label"	"სროლის სიჩქარე მრავალჯერადი გასროლისას"
+		"SpecialShotsBonusFireRate_postvalue_label"	"სროლის სიჩქარე მრავალჯერადი გასროლისას"
 		"SpecialShotsBonusFireRate_postfix"	"%"
 		"SpecialShotsBonusFireRate_prefix"	"+"
-		"SplitShotWeaponDuration_label"		"Stack Duration"
-		"SplitShotWeaponDuration_postvalue_label"		"Stack Duration"
+		"SplitShotWeaponDuration_label"		"დაგროვების ხანგრძლივობა"
+		"SplitShotWeaponDuration_postvalue_label"		"დაგროვების ხანგრძლივობა"
 		"SplitShotWeaponDuration_prefix"		""
-		"SplitShotWeaponDuration_postfix"		"s"
+		"SplitShotWeaponDuration_postfix"		"წმ"
 		
 		// upgrade_blood_tribute			// Blood Tribute
-		"upgrade_blood_tribute_desc"		"Toggle: Continually sacrifice Health to improve {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Move Speed</span>. "
+		"upgrade_blood_tribute_desc"		"ჩართვა/გამორთვა: სიცოცხლეს მუდმივად სწირავთ, რათა გაზარდოთ {g:citadel_inline_attribute:'FireRate'}, <span class=\"highlight\">დებაფის წინაღობა</span> და <span class=\"highlight\">მოძრაობის სიჩქარე</span>."
 
 		//"upgrade_non_player_bonus_sacrifice"	"Cultlist Sacrifice"
-		"upgrade_non_player_bonus_sacrifice_desc"	"Target an enemy NPC and consume it for <span class=\"highlight\">{s:BonusSoulsPct}% Bonus Souls</span> and grants a powerful long lasting buff."
+		"upgrade_non_player_bonus_sacrifice_desc"	"მონიშნეთ მტრის NPC და მოიხმარეთ, რომ მიიღოთ <span class=\"highlight\">{s:BonusSoulsPct}% დამატებითი სული</span> და ძლიერი, ხანგრძლივი ბაფი."
 
 		//"upgrade_capacitor"						"Capacitor"
-		"upgrade_capacitor_desc"					"Launch a projectile that deals <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span>, applies a strong slow that recovers over time, <span class=\"highlight\">prevents Stamina usage</span> and <span class=\"highlight\">Silences</span> their <span class=\"highlight\">movement-based items and abilities</span>."
+		"upgrade_capacitor_desc"					"გაისროლეთ ჭურვი, რომელიც <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} ზიანს</span> აყენებს, ძლიერ შენელებას იწვევს (რომელიც დროთა განმავლობაში ქრება), <span class=\"highlight\">გამძლეობის გამოყენებას კრძალავს</span> და <span class=\"highlight\">აჩუმებს</span> სამიზნის <span class=\"highlight\">მოძრაობაზე დაფუძნებულ ნივთებსა და უნარებს</span>."
 		
 		//"upgrade_enchanted_holsters"			"Enchanted Holsters"
-		"upgrade_enchanted_holsters_desc"		"While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed. <br><span class=\"diminish\">Each stack refreshes the duration.</span>"
+		"upgrade_enchanted_holsters_desc"		"ბრძოლაში ყოფნისას, უნარის ან ნივთის გამოყენებისას მიიღებთ დაგროვებად ბაფს, რომელიც ზრდის სროლის სიჩქარესა და გადატენვის სიჩქარეს. <br><span class=\"diminish\">ყოველი დაგროვება ხანგრძლივობას თავიდან აახლებს.</span>"
 		
 		// "upgrade_weapon_backstabber"			"Stalker"
-		"upgrade_weapon_backstabber_desc"		"Dealing {g:citadel_inline_attribute:'WeaponDamage'} at close range opens a wound and grants you {g:citadel_inline_attribute:'BonusMoveSpeed'}. <br><br>Wounded enemies take {g:citadel_inline_attribute:'SpiritDPS'}, have reduced {g:citadel_inline_attribute:'BulletResist'}, and are revealed <span class=\"highlight\">through walls</span>."
-		"BackstabberRadius_label"		"Bonus Radius"
-		"BackstabberRadius_postvalue_label"		"Bonus Radius"
+		"upgrade_weapon_backstabber_desc"		"ახლო მანძილიდან {g:citadel_inline_attribute:'WeaponDamage'}-ის მიყენებისას სამიზნეს ჭრილობა უჩნდება და თქვენ {g:citadel_inline_attribute:'BonusMoveSpeed'}-ს იღებთ. <br><br>დაჭრილი მტრები იღებენ {g:citadel_inline_attribute:'SpiritDPS'}-ს, მათი {g:citadel_inline_attribute:'BulletResist'} მცირდება და მათ <span class=\"highlight\">კედლების მიღმაც</span> ხედავთ."
+		"BackstabberRadius_label"		"დამატებითი რადიუსი"
+		"BackstabberRadius_postvalue_label"		"დამატებითი რადიუსი"
 		"BackstabberRadius_prefix"		""
-		"BackstabberRadius_postfix"		"m"
-		"ProcRadius_label"				"Close Range"
-		"ProcRadius_postvalue_label"	"Close Range"
-		"ProcRadius_postfix"			"m"
+		"BackstabberRadius_postfix"		"მ"
+		"ProcRadius_label"				"ახლო მანძილი"
+		"ProcRadius_postvalue_label"	"ახლო მანძილი"
+		"ProcRadius_postfix"			"მ"
 		
 
 		//"upgrade_express_shot"				"Express Shot"
-		"upgrade_express_shot_desc"				"Your next attack will <span class=\"highlight\">fire twice</span> in quick succession with <span class=\"highlight\">increased damage</span> and velocity. This attack consumes extra ammo."
-		"ProcAmmoConsumed_label"				"Extra Ammo Consumed"
-		"ProcAmmoConsumed_postvalue_label"				"Extra Ammo Consumed"
+		"upgrade_express_shot_desc"				"თქვენი შემდეგი შეტევა მცირე ინტერვალით <span class=\"highlight\">ორჯერ ისვრის</span>, გაზრდილი <span class=\"highlight\">ზიანითა</span> და სიჩქარით. ეს შეტევა დამატებით ტყვიებს ხარჯავს."
+		"ProcAmmoConsumed_label"				"დახარჯული დამატებითი ტყვიები"
+		"ProcAmmoConsumed_postvalue_label"				"დახარჯული დამატებითი ტყვიები"
 		"ProcAmmoConsumed_postfix"				""
 
 		
 		//Melee Charge
-		"upgrade_melee_charge_desc"				"Your next <span class=\"highlight\">Heavy Melee</span> attack against an enemy <span class=\"highlight\">deals increased damage</span>."
-		"MeleeDistanceScale_label"				"Heavy Melee Distance"
-		"MeleeDistanceScale_postvalue_label"				"Heavy Melee Distance"
+		"upgrade_melee_charge_desc"				"მტერზე თქვენი შემდეგი <span class=\"highlight\">მძიმე ახლო ბრძოლის</span> შეტევა <span class=\"highlight\">გაზრდილ ზიანს აყენებს</span>."
+		"MeleeDistanceScale_label"				"მძიმე ახლო ბრძოლის მანძილი"
+		"MeleeDistanceScale_postvalue_label"				"მძიმე ახლო ბრძოლის მანძილი"
 		"MeleeDistanceScale_prefix"				"+"
 		"MeleeDistanceScale_postfix"			"%"
 		"BonusHeavyMeleeDamage_prefix"			"+"
-		"BonusHeavyMeleeDamage_label"			"Bonus Heavy Damage"
-		"BonusHeavyMeleeDamage_postvalue_label"			"Bonus Heavy Damage"
+		"BonusHeavyMeleeDamage_label"			"დამატებითი მძიმე ზიანი"
+		"BonusHeavyMeleeDamage_postvalue_label"			"დამატებითი მძიმე ზიანი"
 		"BonusHeavyMeleeDamage_postfix"			"%"
 
 		// "upgrade_crushing_fists"				"Crushing Fists"
-		"upgrade_crushing_fists_desc"			"Your <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> will <span class=\"highlight\">restore ammo</span> and apply a <span class=\"highlight\">stacking bullet resist debuff</span> on enemies. Heavy melee applies 2 stacks. <br><br>If the target reaches max stacks, they will be <span class=\"highlight\">stunned</span>."
-		"notification_crushing_fists_stun"		"Crushing Fists - Stun!"
+		"upgrade_crushing_fists_desc"			"თქვენი <span class=\"highlight\">{g:citadel_inline_attribute:'MeleeDamage'}</span> <span class=\"highlight\">ტყვიებს აღადგენს</span> და მტრებზე <span class=\"highlight\">ტყვიის წინაღობის დამგროვებელ დებაფს</span> გამოიყენებს. მძიმე ახლო ბრძოლა 2 დაგროვებას იძლევა. <br><br>მაქსიმალური დაგროვებისას სამიზნე <span class=\"highlight\">გაოგნდება</span>."
+		"notification_crushing_fists_stun"		"მჭრელი მუშტები - გაოგნება!"
 
 		//"upgrade_stackingdamageproc"		"Hungering Blade"
-		"upgrade_stackingdamageproc_desc"	"Dealing damage to <span class=\"highlight\">low health</span> heroes deals {g:citadel_inline_attribute:'BonusWeaponDamage'}. <br><br>This effect stacks every time it procs, permanently increasing the {g:citadel_inline_attribute:'BonusWeaponDamage'}."
+		"upgrade_stackingdamageproc_desc"	"<span class=\"highlight\">დაბალი სიცოცხლის მქონე</span> გმირისთვის ზიანის მიყენებისას დამატებით {g:citadel_inline_attribute:'BonusWeaponDamage'}-ს აყენებთ. <br><br>ეფექტი ყოველი გააქტიურებისას გროვდება და {g:citadel_inline_attribute:'BonusWeaponDamage'}-ს სამუდამოდ ზრდის."
 
 		//"upgrade_building_buster"				"Explosive Demolition"
-		"upgrade_building_buster_desc"		"Throw a cluster of sticky explosives that explode for {g:citadel_inline_attribute:'WeaponDamage'} after a long delay. <br><br>If it hits a <span class=\"highlight\">boss</span>, it deals {g:citadel_inline_attribute:'BonusWeaponDamage'}."
-		"BossDamage_postvalue_label" "Boss Damage"
+		"upgrade_building_buster_desc"		"ისროლეთ წებოვანი ასაფეთქებლების შეკვრა, რომელიც ხანგრძლივი დაყოვნების შემდეგ ფეთქდება და {g:citadel_inline_attribute:'WeaponDamage'}-ს აყენებს. <br><br><span class=\"highlight\">ბოსზე</span> მოხვედრისას დამატებით {g:citadel_inline_attribute:'BonusWeaponDamage'}-ს აყენებს."
+		"BossDamage_postvalue_label" "ბოსისთვის მიყენებული ზიანი"
 
 
 		//-----------------------------------------------------------------------------
@@ -417,292 +417,292 @@
 		//-----------------------------------------------------------------------------
 		
 		// "upgrade_mystic_regeneration"		"Mystic Regeneration"
-		"upgrade_mystic_regeneration_desc"		"Dealing {g:citadel_inline_attribute:'SpiritDamage'} to enemy Heroes grants you Bonus {g:citadel_inline_attribute:'Regen'}. Stacks when dealing damage to different heroes."
+		"upgrade_mystic_regeneration_desc"		"მტრის გმირებისთვის {g:citadel_inline_attribute:'SpiritDamage'}-ის მიყენება გაძლევთ დამატებით {g:citadel_inline_attribute:'Regen'}-ს. სხვადასხვა გმირისთვის ზიანის მიყენებისას ეფექტი გროვდება."
 
 		//Spirit Lifesteal
 		"NonHeroAbilityLifestealTooltipOnly_postfix"		"%"
 		
 		//Mystic Vulnerability
-		"upgrade_magic_vulnerability_desc"	"When an enemy takes {g:citadel_inline_attribute:'SpiritDamage'}, they have their {g:citadel_inline_attribute:'SpiritResist'} reduced."		
+		"upgrade_magic_vulnerability_desc"	"როცა მტერი {g:citadel_inline_attribute:'SpiritDamage'}-ს იღებს, მისი {g:citadel_inline_attribute:'SpiritResist'} მცირდება."
 
 		//Healbane
-		"upgrade_healbane_desc"	"Your {g:citadel_inline_attribute:'SpiritDamage'} reduces the enemy's <span class=\"highlight\">Incoming Healing</span>. If an enemy hero dies under this effect, you receive a large heal."
-		"HealOnKill_label"		"Heal On Hero Kill"
+		"upgrade_healbane_desc"	"თქვენი {g:citadel_inline_attribute:'SpiritDamage'} ამცირებს მტრის <span class=\"highlight\">მიღებულ განკურნებას</span>. თუ მტრის გმირი ამ ეფექტის მოქმედებისას მოკვდება, მნიშვნელოვნად განიკურნებით."
+		"HealOnKill_label"		"განკურნება გმირის მოკვლისას"
 
-		"HealOnKill_postvalue_label"		"Heal On Hero Kill"
+		"HealOnKill_postvalue_label"		"განკურნება გმირის მოკვლისას"
 
 		//Mystic Slow
-		"upgrade_magic_slow_desc"	"When the target takes {g:citadel_inline_attribute:'SpiritDamage'}, they have their <span class=\"highlight\">Move Speed</span> reduced."
+		"upgrade_magic_slow_desc"	"როცა სამიზნე {g:citadel_inline_attribute:'SpiritDamage'}-ს იღებს, მისი <span class=\"highlight\">მოძრაობის სიჩქარე</span> მცირდება."
 
 		//Escalating Exposure
-		"upgrade_escalating_exposure_desc"	"Dealing {g:citadel_inline_attribute:'SpiritDamage'} applies a stacking <span class=\"highlight\">Spirit Amp</span> that increases your {g:citadel_inline_attribute:'SpiritDamage'} to the target."
-		"EscalatingExposureProcCooldown_label"	"Max Frequency Per Target"
-		"EscalatingExposureProcCooldown_postvalue_label"	"Max Frequency Per Target"
-		"EscalatingExposureProcCooldown_postfix"	"s"
-		"EscalatingExposureTechArmorDamageReduction_label"	"Spirit Resist On Spirit Damage"
-		"EscalatingExposureTechArmorDamageReduction_postvalue_label"	"Spirit Resist On Spirit Damage"
+		"upgrade_escalating_exposure_desc"	"{g:citadel_inline_attribute:'SpiritDamage'}-ის მიყენება აგროვებს <span class=\"highlight\">სულის გაძლიერებას</span>, რომელიც სამიზნისთვის თქვენი {g:citadel_inline_attribute:'SpiritDamage'}-ის ზიანს ზრდის."
+		"EscalatingExposureProcCooldown_label"	"მაქსიმალური სიხშირე თითო სამიზნეზე"
+		"EscalatingExposureProcCooldown_postvalue_label"	"მაქსიმალური სიხშირე თითო სამიზნეზე"
+		"EscalatingExposureProcCooldown_postfix"	"წმ"
+		"EscalatingExposureTechArmorDamageReduction_label"	"სულის წინააღმდეგობა სულის ზიანისას"
+		"EscalatingExposureTechArmorDamageReduction_postvalue_label"	"სულის წინააღმდეგობა სულის ზიანისას"
 		"EscalatingExposureTechArmorDamageReduction_postfix"	"%"
 
 		//Mystic Reach
-		"upgrade_magic_reach_desc"			"Imbue an ability to increase its <span class=\"highlight\">range</span> and <span class=\"highlight\">effect radius</span>."
+		"upgrade_magic_reach_desc"			"გააძლიერეთ უნარი, რათა გაიზარდოს მისი <span class=\"highlight\">მანძილი</span> და <span class=\"highlight\">ეფექტის რადიუსი</span>."
 
 		//Improved Reach
-		"upgrade_tech_range_desc"			"Increases the <span class=\"highlight\">range</span> and <span class=\"highlight\">effect radius</span> of your abilities and items."
+		"upgrade_tech_range_desc"			"ზრდის თქვენი უნარებისა და ნივთების <span class=\"highlight\">მანძილსა</span> და <span class=\"highlight\">ეფექტის რადიუსს</span>."
 
 		//Omni Spirit
-		"upgrade_long_range_slowing_tech/modifier_long_range_slowing_tech_proc/modifier_slow_base"	"Slowed"
+		"upgrade_long_range_slowing_tech/modifier_long_range_slowing_tech_proc/modifier_slow_base"	"შენელებული"
 
 		//Improved Cooldown
-		"upgrade_magic_tempo_desc"	"Imbue an ability to reduce its <span class=\"highlight\">Cooldown</span>."
+		"upgrade_magic_tempo_desc"	"გააძლიერეთ უნარი, რათა შეუმცირდეს <span class=\"highlight\">ქულდაუნი</span>."
 
 		//Superior Cooldown
-		"upgrade_cooldown_reduction_desc"	"Reduces the <span class=\"highlight\">Cooldown</span> of your abilities."
+		"upgrade_cooldown_reduction_desc"	"ამცირებს თქვენი უნარების <span class=\"highlight\">ქულდაუნს</span>."
 
 		//Transcendent Cooldown
-		"upgrade_transcendent_cooldown_desc"	"Reduces the <span class=\"highlight\">Cooldown</span> of your abilities and items."
+		"upgrade_transcendent_cooldown_desc"	"ამცირებს თქვენი უნარებისა და ნივთების <span class=\"highlight\">ქულდაუნს</span>."
 
 		//Extra Charge
 		//"upgrade_extra_charge_desc"	"Adds one to your ability max <span class=\"highlight\">charges</span>."
 		"BonusSpiritForChargedAbilities_prefix"						"+"
-		"BonusSpiritForChargedAbilities_label"						"Bonus Spirit Power for Charged Abilities"
-		"BonusSpiritForChargedAbilities_postvalue_label"						"Bonus Spirit Power for Charged Abilities"
+		"BonusSpiritForChargedAbilities_label"						"დამატებითი სულის ძალა დამუხტული უნარებისთვის"
+		"BonusSpiritForChargedAbilities_postvalue_label"						"დამატებითი სულის ძალა დამუხტული უნარებისთვის"
 
 		//Rapid Recharge
-		"CooldownReductionOnChargedAbilities_label"	"Cooldown Reduction For Charged Abilities"
-		"CooldownReductionOnChargedAbilities_postvalue_label"	"Cooldown Reduction For Charged Abilities"
+		"CooldownReductionOnChargedAbilities_label"	"დამუხტული უნარების ქულდაუნის შემცირება"
+		"CooldownReductionOnChargedAbilities_postvalue_label"	"დამუხტული უნარების ქულდაუნის შემცირება"
 		"CooldownReductionOnChargedAbilities_postfix" "%"
 		"CooldownReductionOnChargedAbilities_prefix" "+"
 
 		//Alchemical Fire
-		"upgrade_thermal_detonator_desc"		"Throw a flask that explodes on contact, creating an area that does increasing {g:citadel_inline_attribute:'SpiritDamage'} <span class=\"highlight\">per second</span> and reduces enemy <span class=\"highlight\">Bullet Resist</span>.<br><br>{s:NonHeroReductionPercent}% less effective vs non-heroes."
+		"upgrade_thermal_detonator_desc"		"ისროლეთ კოლბა, რომელიც შეხებისას ფეთქდება და ქმნის არეს, სადაც ყოველ <span class=\"highlight\">წამში</span> მზარდ {g:citadel_inline_attribute:'SpiritDamage'}-ს აყენებს და მტრის <span class=\"highlight\">ტყვიის წინაღობას</span> ამცირებს.<br><br>არა-გმირებზე {s:NonHeroReductionPercent}%-ით ნაკლებად ეფექტურია."
 		"BonusBaseWeaponDamageTaken_prefix"		"+"
-		"BonusBaseWeaponDamageTaken_label"		"Weapon Damage"
-		"BonusBaseWeaponDamageTaken_postvalue_label"		"Weapon Damage"
+		"BonusBaseWeaponDamageTaken_label"		"იარაღის ზიანი"
+		"BonusBaseWeaponDamageTaken_postvalue_label"		"იარაღის ზიანი"
 		"BonusBaseWeaponDamageTaken_postfix"	"%"
 
 		//Fleetfoot
-		"upgrade_fleetfoot_boots_active_desc"	"Gain bonus <span class=\"highlight\">Move Speed</span> and <span class=\"highlight\">Slow Resistance</span>."
-		"upgrade_fleetfoot_boots_passive_desc"	"Removes the <span class=\"highlight\">Move Speed</span> penalty while shooting."
+		"upgrade_fleetfoot_boots_active_desc"	"მიიღეთ დამატებითი <span class=\"highlight\">მოძრაობის სიჩქარე</span> და <span class=\"highlight\">შენელებისადმი წინააღმდეგობა</span>."
+		"upgrade_fleetfoot_boots_passive_desc"	"სროლისას ხსნის <span class=\"highlight\">მოძრაობის სიჩქარის</span> ჯარიმას."
 
 		//Kinetic Dash
-		"upgrade_kinetic_sash_desc"		"When you <span class=\"highlight\">Dash-Jump</span> you gain <span class=\"highlight\">Fire Rate</span> and bonus <span class=\"highlight\">Ammo</span> until your next reload. Lasts up to {s:AbilityDuration}s."
+		"upgrade_kinetic_sash_desc"		"<span class=\"highlight\">დაშ-ხტომისას</span> მომდევნო გადატენვამდე მიიღებთ <span class=\"highlight\">სროლის სიჩქარესა</span> და დამატებით <span class=\"highlight\">ტყვიებს</span>. გრძელდება მაქსიმუმ {s:AbilityDuration}წმ."
 
 		//Arcane Surge
-		"upgrade_arcane_surge_desc"			"After you <span class=\"highlight\">Dash-Jump</span>, the <span class=\"highlight\">next ability you use</span> within {s:ArcaneSurgeWindow}s will have bonus <span class=\"highlight\">Range, Duration,</span> and <span class=\"highlight\">Spirit Power</span>."
-		"modifier_arcane_surge_triggered"	"Arcane Surge!"
-		"modifier_arcane_surge_ability"		"Ability Surged!"
-		"ArcaneSurgeWindow_label"				"Cast Window"
-		"ArcaneSurgeWindow_postvalue_label"		"Cast Window"
-		"ArcaneSurgeWindow_postfix"				"s"
+		"upgrade_arcane_surge_desc"			"<span class=\"highlight\">დაშ-ხტომის</span> შემდეგ {s:ArcaneSurgeWindow}წმ-ის განმავლობაში გამოყენებულ <span class=\"highlight\">შემდეგ უნარს</span> ექნება დამატებითი <span class=\"highlight\">მანძილი, ხანგრძლივობა</span> და <span class=\"highlight\">სულის ძალა</span>."
+		"modifier_arcane_surge_triggered"	"არკანული მოზღვავება!"
+		"modifier_arcane_surge_ability"		"უნარი გაძლიერებულია!"
+		"ArcaneSurgeWindow_label"				"გამოყენების დროის ფანჯარა"
+		"ArcaneSurgeWindow_postvalue_label"		"გამოყენების დროის ფანჯარა"
+		"ArcaneSurgeWindow_postfix"				"წმ"
 
 		//Active Reload
-		"upgrade_active_reload_desc"	"While reloading, pressing {g:citadel_binding:'Reload'} during the highlighted portion will <span class=\"highlight\">instantly finish your reload</span> and grant you <span class=\"highlight\">Fire Rate</span>, <span class=\"highlight\">Bullet Lifesteal</span> and <span class=\"highlight\">Move Speed</span>."
+		"upgrade_active_reload_desc"	"გადატენვისას, მონიშნულ მონაკვეთში {g:citadel_binding:'Reload'}-ზე დაჭერა <span class=\"highlight\">მყისიერად დაასრულებს გადატენვას</span> და მოგცემთ <span class=\"highlight\">სროლის სიჩქარეს</span>, <span class=\"highlight\">ტყვიებით სიცოცხლის მოპარვასა</span> და <span class=\"highlight\">მოძრაობის სიჩქარეს</span>."
 
 		//Slowing Hex
-		"upgrade_containment_desc"			"<span class=\"highlight\">Slows movement</span> of enemy target. Also <span class=\"highlight\">Silences</span> their <span class=\"highlight\">movement-based items and abilities</span>.<br><span class=\"diminish\">Increases the target's gravity.<br>Does not affect target's stamina usage.</span>"
+		"upgrade_containment_desc"			"<span class=\"highlight\">ანელებს</span> მტრის სამიზნის მოძრაობას. ასევე <span class=\"highlight\">აჩუმებს</span> მის <span class=\"highlight\">მოძრაობაზე დაფუძნებულ ნივთებსა და უნარებს</span>.<br><span class=\"diminish\">ზრდის სამიზნის გრავიტაციას.<br>არ მოქმედებს სამიზნის გამძლეობის გამოყენებაზე.</span>"
 
 		//Spirit Sap
-		"upgrade_spirit_sap_desc"			"Target an enemy to <span class=\"highlight\">reduce their Spirit Resist</span> and <span class=\"highlight\">Spirit Power</span>."
+		"upgrade_spirit_sap_desc"			"მონიშნეთ მტერი, რათა <span class=\"highlight\">შეუმციროთ სულის წინააღმდეგობა</span> და <span class=\"highlight\">სულის ძალა</span>."
 
 		//Focus Lens
-		"upgrade_focus_lens_desc"			"Target an enemy to <span class=\"highlight\">Silence</span> them. A portion of <span class=\"highlight\">all damage dealt</span> during the silence gets applied to the target when the silence wears off."
-		"PercentDamage_label"				"Damage On Expire"
-		"PercentDamage_postvalue_label"				"Damage On Expire"
+		"upgrade_focus_lens_desc"			"მონიშნეთ მტერი, რათა <span class=\"highlight\">აჩუმოთ</span>. გაჩუმების მოქმედებისას მიყენებული <span class=\"highlight\">მთლიანი ზიანის</span> ნაწილი სამიზნეს ეფექტის დასრულებისას მიადგება."
+		"PercentDamage_label"				"ზიანი ეფექტის დასრულებისას"
+		"PercentDamage_postvalue_label"				"ზიანი ეფექტის დასრულებისას"
 		"PercentDamage_postfix"				"%"
 
 		//Withering Whip , Rusted Barrel
-		"upgrade_withering_whip_desc"		"Target an enemy to reduce their <span class=\"highlight\">Fire Rate</span> and <span class=\"highlight\">Bullet Resistance</span>."
-		"modifier_withering_whip_debuff"	"-Fire Rate"
-		"MagicAmp_label"					"Spirit Amp"
-		"MagicAmp_postvalue_label"					"Spirit Amp"
+		"upgrade_withering_whip_desc"		"მონიშნეთ მტერი, რათა შეუმციროთ <span class=\"highlight\">სროლის სიჩქარე</span> და <span class=\"highlight\">ტყვიის წინაღობა</span>."
+		"modifier_withering_whip_debuff"	"-სროლის სიჩქარე"
+		"MagicAmp_label"					"სულის გაძლიერება"
+		"MagicAmp_postvalue_label"					"სულის გაძლიერება"
 		"MagicAmp_postfix"					"%"
-		"WitheringWhipDisarmDuration_label"	"Duration"
-		"WitheringWhipDisarmDuration_postvalue_label"	"Duration"
-		"WitheringWhipDisarmDuration_postfix"	"s"
-		"SpiritPower_label"					"Spirit Power"
-		"SpiritPower_postvalue_label"					"Spirit Power"
+		"WitheringWhipDisarmDuration_label"	"ხანგრძლივობა"
+		"WitheringWhipDisarmDuration_postvalue_label"	"ხანგრძლივობა"
+		"WitheringWhipDisarmDuration_postfix"	"წმ"
+		"SpiritPower_label"					"სულის ძალა"
+		"SpiritPower_postvalue_label"					"სულის ძალა"
 		"SpiritPower_prefix"					"+"
 
 		// Disarming Hex
-		"upgrade_greater_withering_whip_desc"		"<span class=\"highlight\">Disarms</span> enemy target and reduces their <span class=\"highlight\">Bullet Resist</span>."
-		"upgrade_greater_withering_whip_debuff"		"Disarmed"
+		"upgrade_greater_withering_whip_desc"		"<span class=\"highlight\">განიარაღებს</span> მტერს და უმცირებს <span class=\"highlight\">ტყვიის წინაღობას</span>."
+		"upgrade_greater_withering_whip_debuff"		"განიარაღებული"
 
 		//Ethereal Shift
-		"upgrade_self_bubble_desc"			"Instantly enter a void state and become Invulnerable for a short duration."
-		"upgrade_self_bubble_desc2"			"Afterwards, gain a variety of temporary buffs:"
-		"ShiftingVeil_channel_desc"			"Invulnerable"
-		"ShiftingVeilDuration_label"			"Duration"
-		"ShiftingVeilDuration_postvalue_label"			"Duration"
-		"ShiftingVeilDuration_postfix"		"s"
-		"BonusSpiritDuration_label"			"Bonus Spirit Duration"
-		"BonusSpiritDuration_postvalue_label"			"Bonus Spirit Duration"
-		"BonusSpiritDuration_postfix"			"s"
+		"upgrade_self_bubble_desc"			"მყისიერად გადადით სიცარიელის მდგომარეობაში და მცირე ხნით გახდით დაუზიანებელი."
+		"upgrade_self_bubble_desc2"			"შემდეგ მიიღებთ დროებით ბაფებს:"
+		"ShiftingVeil_channel_desc"			"დაუზიანებელი"
+		"ShiftingVeilDuration_label"			"ხანგრძლივობა"
+		"ShiftingVeilDuration_postvalue_label"			"ხანგრძლივობა"
+		"ShiftingVeilDuration_postfix"		"წმ"
+		"BonusSpiritDuration_label"			"სულის ძალის ბონუსის ხანგრძლივობა"
+		"BonusSpiritDuration_postvalue_label"			"სულის ძალის ბონუსის ხანგრძლივობა"
+		"BonusSpiritDuration_postfix"			"წმ"
 		"BonusTechPower_prefix"				"{s:sign}"
-		"BonusTechPower_label"				"Spirit Power"
-		"BonusTechPower_postvalue_label"				"Spirit Power"
-		"shifting_veil_bonus"			"Spirit Power, Speed, and Spirit Resist"
+		"BonusTechPower_label"				"სულის ძალა"
+		"BonusTechPower_postvalue_label"				"სულის ძალა"
+		"shifting_veil_bonus"			"სულის ძალა, სიჩქარე და სულის წინააღმდეგობა"
 
 		//Rescue Beam
-		"upgrade_rescue_beam_desc"		"<span class=\"highlight\">Heals</span> a target allied hero and yourself for a percentage of <span class=\"highlight\">Max Health</span>. Once while healing, you can <span class=\"highlight\">Pull</span> the target towards you. Can be self-cast."
+		"upgrade_rescue_beam_desc"		"<span class=\"highlight\">კურნავს</span> მოკავშირე გმირსაც და თქვენც <span class=\"highlight\">მაქსიმალური სიცოცხლის</span> პროცენტით. განკურნებისას ერთხელ შეგიძლიათ სამიზნე თქვენსკენ <span class=\"highlight\">მოქაჩოთ</span>. საკუთარ თავზეც გამოიყენება."
 		"SelfModifier_postfix"			"%"
-		"upgrade_rescue_beam_pull"		"Pull Target"
+		"upgrade_rescue_beam_pull"		"სამიზნის მოქაჩვა"
 
 		//Slowing Spirit
-		"upgrade_slowing_tech/modifier_slowing_tech_proc/modifier_slow_base"						"Slowed"
+		"upgrade_slowing_tech/modifier_slowing_tech_proc/modifier_slow_base"						"შენელებული"
 
 		//Refresher
-		"upgrade_ability_refresher_desc"	"<span class=\"highlight\">Reset the cooldown</span> of all your abilities and <span class=\"highlight\">restore all your charges</span>."
+		"upgrade_ability_refresher_desc"	"<span class=\"highlight\">განაახლეთ ყველა უნარის ქულდაუნი</span> და <span class=\"highlight\">აღიდგინეთ ყველა მუხტი</span>."
 
 		//Cold Front
-		"upgrade_cold_front_desc"			"Release an expanding ice blast that deals {g:citadel_inline_attribute:'SpiritDamage'} and <span class=\"highlight\">Slows</span> targets it hits."
+		"upgrade_cold_front_desc"			"გაუშვით გაფართოებადი ყინულის აფეთქება, რომელიც {g:citadel_inline_attribute:'SpiritDamage'}-ს აყენებს და მოხვედრილ სამიზნეებს <span class=\"highlight\">ანელებს</span>."
 
 		//Arctic Blast
-		"upgrade_arctic_blast_desc"			"Release an expanding ice blast that deals {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">Freezing</span> and then <span class=\"highlight\">Slowing</span> targets it hits.<br><br>Slowed targets have their <span class=\"highlight\">stamina regen frozen</span>"
-		"ArcticBlastSlowDuration_label"		"Slow Duration"
-		"ArcticBlastSlowDuration_postvalue_label"		"Slow Duration"
-		"ArcticBlastSlowDuration_postfix"	"s"
-		"ArcticBlastPercentDamage_label"	"Frozen Bonus Damage"
-		"ArcticBlastPercentDamage_postvalue_label"	"Frozen Bonus Damage"
+		"upgrade_arctic_blast_desc"			"გაუშვით გაფართოებადი ყინულის აფეთქება, რომელიც {g:citadel_inline_attribute:'SpiritDamage'}-ს აყენებს, მოხვედრილ სამიზნეებს <span class=\"highlight\">ყინავს</span> და შემდეგ <span class=\"highlight\">ანელებს</span>.<br><br>შენელებულ სამიზნეებს <span class=\"highlight\">გამძლეობის რეგენერაცია ეყინებათ</span>"
+		"ArcticBlastSlowDuration_label"		"შენელების ხანგრძლივობა"
+		"ArcticBlastSlowDuration_postvalue_label"		"შენელების ხანგრძლივობა"
+		"ArcticBlastSlowDuration_postfix"	"წმ"
+		"ArcticBlastPercentDamage_label"	"დამატებითი ზიანი გაყინულზე"
+		"ArcticBlastPercentDamage_postvalue_label"	"დამატებითი ზიანი გაყინულზე"
 		"ArcticBlastPercentDamage_postfix"	"%"
 
 		//Knockdown
-		"upgrade_target_stun_desc"			"Apply a <span class=\"highlight\">Stun</span> after <span class=\"highlight\">{s:StunDelay}s</span>. Stun duration is increased against <span class=\"highlight\">airborne</span> targets.<br><br><span class=\"diminish\">Increases the target's gravity for the duration of the stun.</span>"
+		"upgrade_target_stun_desc"			"გამოიწვიეთ <span class=\"highlight\">გაოგნება</span> <span class=\"highlight\">{s:StunDelay}წმ</span>-ის შემდეგ. ჰაერში მყოფ <span class=\"highlight\">სამიზნეებზე</span> გაოგნების ხანგრძლივობა იზრდება.<br><br><span class=\"diminish\">გაოგნების ხანგრძლივობით იზრდება სამიზნის გრავიტაცია.</span>"
 		
 		//Vortex Web
-		"upgrade_aoe_root_active"		"Throw a <span class=\"highlight\">vacuum</span> grenade, pulling all enemies into a small area and applying <span class=\"highlight\">Slowing Hex</span>.  <span class=\"diminish\"><br><br>Alt Cast to Target Unit Directly.</span>"
+		"upgrade_aoe_root_active"		"ისროლეთ <span class=\"highlight\">ვაკუუმის</span> ყუმბარა, რომელიც ყველა მტერს მცირე არეში მოიზიდავს და <span class=\"highlight\">შენელების წყევლას</span> დაადებს.  <span class=\"diminish\"><br><br>Alt-ით პირდაპირ მონიშნეთ სამიზნე ერთეული.</span>"
 
 		//Curse
-		"upgrade_glitch_desc"					"Curses an enemy - <span class=\"highlight\">interrupting, Silencing, Disarming</span>, and <span class=\"highlight\">preventing item usage</span>. <span class=\"highlight\">Removes all non-ultimate buffs</span>.<br><br>Your own <span class=\"highlight\">Damage Output</span> is reduced for the duration."
-		"modifier_glitch_debuff"				"Cursed!"
-		"modifier_glitch_self_penalty"			"Curse Backlash"
+		"upgrade_glitch_desc"					"წყევლა მტერს - <span class=\"highlight\">აწყვეტინებს, აჩუმებს და განაიარაღებს</span>, ასევე <span class=\"highlight\">უკრძალავს ნივთების გამოყენებას</span>. <span class=\"highlight\">ხსნის ყველა არაულტიმატურ ბაფს</span>.<br><br>ეფექტის მოქმედებისას თქვენი <span class=\"highlight\">მიყენებული ზიანი</span> მცირდება."
+		"modifier_glitch_debuff"				"დაწყევლილი!"
+		"modifier_glitch_self_penalty"			"წყევლის უკუშედეგი"
 
 		//Bullet Resist Shredder
-		"upgrade_bullet_resist_shredder_desc"	"Reduces <span class=\"highlight\">Bullet Resist</span> on enemies when you deal {g:citadel_inline_attribute:'SpiritDamage'}."
-		"upgrade_bullet_resist_shredder/modifier_bullet_armor_shredder_proc/modifier_bullet_armor_shredder" "Reduced bullet armor"
+		"upgrade_bullet_resist_shredder_desc"	"მტრისთვის {g:citadel_inline_attribute:'SpiritDamage'}-ის მიყენებისას მცირდება მისი <span class=\"highlight\">ტყვიის წინაღობა</span>."
+		"upgrade_bullet_resist_shredder/modifier_bullet_armor_shredder_proc/modifier_bullet_armor_shredder" "ტყვიის ჯავშანი შემცირებულია"
 
 		//Echo Shard
-		"upgrade_ability_power_shard_active"	"<span class=\"highlight\">Reset the cooldown</span> of the imbued non-ultimate ability.<br><br>This item's cooldown is increased by <span class=\"highlight\">the cooldown of the imbued ability</span>."
+		"upgrade_ability_power_shard_active"	"<span class=\"highlight\">განაახლეთ გაძლიერებული არაულტიმატური უნარის ქულდაუნი</span>.<br><br>ამ ნივთის ქულდაუნი იზრდება გაძლიერებული უნარის <span class=\"highlight\">ქულდაუნის ხანგრძლივობით</span>."
 
 		//Duration Extender
-		"upgrade_arcane_extension_desc"	"Imbue an ability to increase its <span class=\"highlight\">Duration</span>."
+		"upgrade_arcane_extension_desc"	"გააძლიერეთ უნარი, რათა გაიზარდოს მისი <span class=\"highlight\">ხანგრძლივობა</span>."
 
 		//Superior Duration
-		"upgrade_imbued_duration_extender_desc"	"Increases the <span class=\"highlight\">duration</span> of your abilities and items."
+		"upgrade_imbued_duration_extender_desc"	"ზრდის თქვენი უნარებისა და ნივთების <span class=\"highlight\">ხანგრძლივობას</span>."
 
 		//Diviner's Kevlar
-		"upgrade_diviners_kevlar_desc"			"Upon casting an <span class=\"highlight\">ultimate ability</span> gain a <span class=\"highlight\">Barrier</span> and temporary <span class=\"highlight\">Spirit Power</span>."
+		"upgrade_diviners_kevlar_desc"			"<span class=\"highlight\">ულტიმატური უნარის</span> გამოყენებისას მიიღეთ <span class=\"highlight\">ბარიერი</span> და დროებითი <span class=\"highlight\">სულის ძალა</span>."
 		"BonusChannelTechPower_prefix"			"+"
 		
-		"BonusChannelTimePercentage_label"		"Channel Duration"
-		"BonusChannelTimePercentage_postvalue_label"		"Channel Duration"
+		"BonusChannelTimePercentage_label"		"არხის ხანგრძლივობა"
+		"BonusChannelTimePercentage_postvalue_label"		"არხის ხანგრძლივობა"
 		"BonusChannelTimePercentage_prefix"		"+"
 		"BonusChannelTimePercentage_postfix"	"%"
 
-		"MODIFIER_VALUE_BONUS_CHANNEL_TIME_PERCENTAGE_label"		"Channel Duration"
-		"MODIFIER_VALUE_BONUS_CHANNEL_TIME_PERCENTAGE_postvalue_label"		"Channel Duration"
+		"MODIFIER_VALUE_BONUS_CHANNEL_TIME_PERCENTAGE_label"		"არხის ხანგრძლივობა"
+		"MODIFIER_VALUE_BONUS_CHANNEL_TIME_PERCENTAGE_postvalue_label"		"არხის ხანგრძლივობა"
 		"MODIFIER_VALUE_BONUS_CHANNEL_TIME_PERCENTAGE_prefix"		"+"
 		"MODIFIER_VALUE_BONUS_CHANNEL_TIME_PERCENTAGE_postfix"	"%"
 
 		//Infuser
-		"upgrade_infuser_desc"			"Gain <span class=\"highlight\">Spirit Lifesteal</span> and <span class=\"highlight\">Spirit Power</span>."
+		"upgrade_infuser_desc"			"მიიღეთ <span class=\"highlight\">სულის სიცოცხლის მოპარვა</span> და <span class=\"highlight\">სულის ძალა</span>."
 
 		//Spirit Strike
-		"upgrade_acolytes_glove_desc"			"When you perform a <span class=\"highlight\">Light or Heavy Melee</span> attack against a hero, deal extra {g:citadel_inline_attribute:'SpiritDamage'} with the attack and reduce the target's <span class=\"highlight\">Spirit Resist</span>.<span class=\"diminish\"><br><br>Cooldown is {s:LightMeleeCooldownMult}x longer for Light Melee hits.</span>"
-		"SpiritDamage_label"					"Spirit Damage"
-		"SpiritDamage_postvalue_label"					"Spirit Damage"
+		"upgrade_acolytes_glove_desc"			"გმირზე <span class=\"highlight\">მსუბუქი ან მძიმე ახლო ბრძოლის</span> შეტევისას შეტევას დამატებით {g:citadel_inline_attribute:'SpiritDamage'} ემატება და სამიზნის <span class=\"highlight\">სულის წინააღმდეგობა</span> მცირდება.<span class=\"diminish\"><br><br>მსუბუქი ახლო ბრძოლის დარტყმებისას ქულდაუნი {s:LightMeleeCooldownMult}-ჯერ ხანგრძლივია.</span>"
+		"SpiritDamage_label"					"სულის ზიანი"
+		"SpiritDamage_postvalue_label"					"სულის ზიანი"
 
 		//Spirit Snatch
-		"upgrade_spirit_snatch_desc"			"When you perform a <span class=\"highlight\">Light or Heavy Melee</span> attack against a hero, the attack deals extra {g:citadel_inline_attribute:'SpiritDamage'} and steals <span class=\"highlight\">Spirit Resist</span> and <span class=\"highlight\">Spirit Power</span>.<span class=\"diminish\"><br><br>Effects are reduced by {s:LightMeleeReduction}% for Light Melee hits.</span>"
-		"SpiritSnatch_TechArmorSteal_label"		"Spirit Resist Steal"
-		"SpiritSnatch_TechArmorSteal_postvalue_label"		"Spirit Resist Steal"
+		"upgrade_spirit_snatch_desc"			"გმირზე <span class=\"highlight\">მსუბუქი ან მძიმე ახლო ბრძოლის</span> შეტევისას შეტევა დამატებით {g:citadel_inline_attribute:'SpiritDamage'}-ს აყენებს და <span class=\"highlight\">სულის წინააღმდეგობასა</span> და <span class=\"highlight\">სულის ძალას</span> პარავს.<span class=\"diminish\"><br><br>მსუბუქი ახლო ბრძოლის დარტყმებისას ეფექტი {s:LightMeleeReduction}%-ით მცირდება.</span>"
+		"SpiritSnatch_TechArmorSteal_label"		"სულის წინააღმდეგობის მოპარვა"
+		"SpiritSnatch_TechArmorSteal_postvalue_label"		"სულის წინააღმდეგობის მოპარვა"
 		"SpiritSnatch_TechArmorSteal_postfix"	"%"
-		"SpiritSnatch_TechPowerSteal_label"		"Spirit Power Steal"
-		"SpiritSnatch_TechPowerSteal_postvalue_label"		"Spirit Power Steal"
+		"SpiritSnatch_TechPowerSteal_label"		"სულის ძალის მოპარვა"
+		"SpiritSnatch_TechPowerSteal_postvalue_label"		"სულის ძალის მოპარვა"
 
 		//Clarity
 		//"upgrade_magic_clarity_desc"			"On ability or item use, gain a <span class=\"highlight\">move speed</span> bonus for {s:AbilityDuration}s. Your next ability cast will remove the move speed bonus and apply a <span class=\"highlight\">Spirit</span> bonus to that ability."
 		"ClarityBonusSpirit_prefix"				"{s:sign}"
 
 		//Surge of Power
-		"upgrade_magic_storm_desc"				"Imbue an ability with <span class=\"highlight\">permanent Spirit Power</span>. When that ability is used, gain bonus <span class=\"highlight\">Move Speed</span> and maintain full speed while attacking."
+		"upgrade_magic_storm_desc"				"უნარს მიანიჭეთ <span class=\"highlight\">სულის მუდმივი ძალა</span>. ამ უნარის გამოყენებისას მიიღეთ დამატებითი <span class=\"highlight\">მოძრაობის სიჩქარე</span> და შეტევისას სრული სიჩქარე შეინარჩუნეთ."
 
 		//Suppressor
-		"upgrade_suppressor_desc"					"When you deal {g:citadel_inline_attribute:'SpiritDamage'} to enemies, you also reduce their <span class=\"highlight\">Fire Rate</span>."
-		"suppressor_debuff"						"-Fire Rate"
+		"upgrade_suppressor_desc"					"მტრებისთვის {g:citadel_inline_attribute:'SpiritDamage'}-ის მიყენებისას ასევე უმცირებთ <span class=\"highlight\">სროლის სიჩქარეს</span>."
+		"suppressor_debuff"						"-სროლის სიჩქარე"
 
 		//Quicksilver Reload
-		"upgrade_quick_silver_desc"				"Your imbued ability charges up over time with {g:citadel_inline_attribute:'BonusSpiritDamage'}, {g:citadel_inline_attribute:'BonusFireRate'}, and <span class=\"highlight\">reloads bullets</span> on use."
+		"upgrade_quick_silver_desc"				"გაძლიერებული უნარი დროთა განმავლობაში იტენება {g:citadel_inline_attribute:'BonusSpiritDamage'}-ითა და {g:citadel_inline_attribute:'BonusFireRate'}-ით, გამოყენებისას კი <span class=\"highlight\">ტყვიებს გადატენის</span>."
 
 		//Resonant Healing
-		"upgrade_resonant_healing_desc"			"While in-combat, <span class=\"highlight\">Heal</span> and gain bonus <span class=\"highlight\">Movement Speed</span> for a short duration when you cast an ability."
-		"HealingPerCast_Label"					"Healing on Ability Cast"
+		"upgrade_resonant_healing_desc"			"ბრძოლაში ყოფნისას, უნარის გამოყენებისას მცირე ხნით <span class=\"highlight\">განიკურნეთ</span> და მიიღეთ დამატებითი <span class=\"highlight\">მოძრაობის სიჩქარე</span>."
+		"HealingPerCast_Label"					"განკურნება უნარის გამოყენებისას"
 
-		"HealingPerCast_postvalue_label"					"Healing on Ability Cast"
+		"HealingPerCast_postvalue_label"					"განკურნება უნარის გამოყენებისას"
 
 		// Magic carpet
-		"upgrade_magic_carpet_desc"				"Summon a Magic Carpet that will <span class=\"highlight\">fly</span> you away. While flying you are immune to slows and doing any action will dismiss the carpet. <span class=\"diminish\"><br>Cannot use abilities while the carpet is being summoned.</span>"
-		"modifier_summon_magiccarpet"			"Summoning Magic Carpet"
+		"upgrade_magic_carpet_desc"				"გამოიძახეთ ჯადოსნური ხალიჩა, რომელიც <span class=\"highlight\">ჰაერში აგაფრენთ</span>. ფრენისას შენელებისადმი იმუნური ხართ და ნებისმიერი მოქმედება ხალიჩას გააქრობს. <span class=\"diminish\"><br>ხალიჩის გამოძახებისას უნარების გამოყენება შეუძლებელია.</span>"
+		"modifier_summon_magiccarpet"			"ჯადოსნური ხალიჩის გამოძახება"
 		"MagicCarpetMoveSpeed_prefix"			"+"
-		"MagicCarpetMoveSpeed_label"			"Bonus Fly Speed"
-		"MagicCarpetMoveSpeed_postvalue_label"			"Bonus Fly Speed"
-		"MagicCarpetMoveSpeed_postfix"			"m"
-		"MagicCarpetShieldDuration_label"		"Shield Duration"
-		"MagicCarpetShieldDuration_postvalue_label"		"Shield Duration"
-		"MagicCarpetShieldDuration_postfix"		"s"
-		"MagicCarpetSummoning_channel"			"Summoning"
+		"MagicCarpetMoveSpeed_label"			"ფრენის დამატებითი სიჩქარე"
+		"MagicCarpetMoveSpeed_postvalue_label"			"ფრენის დამატებითი სიჩქარე"
+		"MagicCarpetMoveSpeed_postfix"			"მ"
+		"MagicCarpetShieldDuration_label"		"ფარის ხანგრძლივობა"
+		"MagicCarpetShieldDuration_postvalue_label"		"ფარის ხანგრძლივობა"
+		"MagicCarpetShieldDuration_postfix"		"წმ"
+		"MagicCarpetSummoning_channel"			"გამოძახება"
 
 		// Hex-Sealed Knuckles
-		"upgrade_superacolytes_glove_desc"			"After dealing an accumulated <span class=\"highlight\">{s:StoredSpiritDamage}</span> spirit damage, your next <span class=\"highlight\">Heavy Melee Attack</span> deals an additional <span class=\"highlight\">{s:StoredSpiritDamage} spirit damage</span>."
-		"StoredSpiritDamage_label"			"Stored Spirit Damage"
-		"StoredSpiritDamage_postvalue_label"			"Stored Spirit Damage"
-		"upgrade_superacolytes_glove/modifier_superacoloytes_glove" "Knuckles Unsealed!"
+		"upgrade_superacolytes_glove_desc"			"დაგროვებული <span class=\"highlight\">{s:StoredSpiritDamage}</span> სულის ზიანის მიყენების შემდეგ თქვენი შემდეგი <span class=\"highlight\">მძიმე ახლო ბრძოლის შეტევა</span> დამატებით <span class=\"highlight\">{s:StoredSpiritDamage} სულის ზიანს</span> აყენებს."
+		"StoredSpiritDamage_label"			"დაგროვებული სულის ზიანი"
+		"StoredSpiritDamage_postvalue_label"			"დაგროვებული სულის ზიანი"
+		"upgrade_superacolytes_glove/modifier_superacoloytes_glove" "მუშტები გახსნილია!"
 
 		//SpiritBurn
-		"upgrade_spirit_burn_desc"	"Dealing significant {g:citadel_inline_attribute:'SpiritDamage'} to an enemy within {s:DamageThresholdDuration}s causes an explosion dealing damage and a burn to that enemy. While burning, enemies take damage over time and receive reduced healing.<br><span class=\"diminish\">The cooldown is per enemy, so each target can only be burned once per cooldown. Deals half-damage on non-heroes.</span>"
-		"modifier_spirit_burn_immunity"	"Spirit Burn Immune"
-		"MinDPS_label" "Minimum DPS"
+		"upgrade_spirit_burn_desc"	"თუ მტერს მნიშვნელოვან {g:citadel_inline_attribute:'SpiritDamage'}-ს {s:DamageThresholdDuration}წმ-ის განმავლობაში მიაყენებთ, აფეთქება მოხდება, რომელიც ზიანს აყენებს და მტერს წვავს. წვისას მტრები დროთა განმავლობაში ზიანს იღებენ და ნაკლებად იკურნებიან.<br><span class=\"diminish\">ქულდაუნი თითოეულ მტერზე ცალ-ცალკეა, ამიტომ თითო სამიზნე ქულდაუნის განმავლობაში მხოლოდ ერთხელ დაიწვება. არა-გმირებს ნახევარ ზიანს აყენებს.</span>"
+		"modifier_spirit_burn_immunity"	"სულიერი წვისგან იმუნური"
+		"MinDPS_label" "მინიმალური ზიანი წამში"
 
-		"MinDPS_postvalue_label" "Minimum DPS"
+		"MinDPS_postvalue_label" "მინიმალური ზიანი წამში"
 
 		//Lightning Scroll
-		"upgrade_ultimate_burst_desc"			"Damage from your ultimate applies a {g:citadel_inline_attribute:'Stun'} and deals {g:citadel_inline_attribute:'BonusSpiritDamage'} after a short delay.</span>"
-		"upgrade_ultimate_burst_upgrade"		"<span class=\"highlight\">Mystic Slow effects</span>"
-		"upgrade_ultimate_burst_hint"			"<span class=\"diminish\">This effect can only trigger once per target per ultimate.</span>"
-		"LightningScrollMysticSlow_label"		"Move Speed on Spirit Damage"
-		"LightningScrollMysticSlow_postvalue_label"		"Move Speed on Spirit Damage"
+		"upgrade_ultimate_burst_desc"			"თქვენი ულტის ზიანი იწვევს {g:citadel_inline_attribute:'Stun'}-ს და მცირე დაყოვნების შემდეგ აყენებს {g:citadel_inline_attribute:'BonusSpiritDamage'}-ს.</span>"
+		"upgrade_ultimate_burst_upgrade"		"<span class=\"highlight\">მისტიკური შენელების ეფექტები</span>"
+		"upgrade_ultimate_burst_hint"			"<span class=\"diminish\">ეს ეფექტი თითო სამიზნეზე თითო ულტის გამოყენებისას მხოლოდ ერთხელ მოქმედებს.</span>"
+		"LightningScrollMysticSlow_label"		"მოძრაობის სიჩქარე სულის ზიანისას"
+		"LightningScrollMysticSlow_postvalue_label"		"მოძრაობის სიჩქარე სულის ზიანისას"
 		"LightningScrollMysticSlow_prefix"		"-"
 		"LightningScrollMysticSlow_postfix"		"%"
-		"DelayBeforeStun_label"					"Delay Before Effect"
-		"DelayBeforeStun_postvalue_label"					"Delay Before Effect"
-		"DelayBeforeStun_postfix"				"s"
+		"DelayBeforeStun_label"					"ეფექტამდე დაყოვნება"
+		"DelayBeforeStun_postvalue_label"					"ეფექტამდე დაყოვნება"
+		"DelayBeforeStun_postfix"				"წმ"
 
-		"MaxHealthDamage_label" "Max Health Damage"
-		"MaxHealthDamage_postvalue_label" "Max Health Damage"
+		"MaxHealthDamage_label" "მაქსიმალური სიცოცხლის ზიანი"
+		"MaxHealthDamage_postvalue_label" "მაქსიმალური სიცოცხლის ზიანი"
 		"MaxHealthDamage_postfix" "%"
 
-		"CurrentHealthDamage_label" "Current Health Damage"
-		"CurrentHealthDamage_postvalue_label" "Current Health Damage"
+		"CurrentHealthDamage_label" "მიმდინარე სიცოცხლის ზიანი"
+		"CurrentHealthDamage_postvalue_label" "მიმდინარე სიცოცხლის ზიანი"
 		"CurrentHealthDamage_postfix" "%"
 
-		"UltimateTechPower_label" "Ultimate Spirit Power"
+		"UltimateTechPower_label" "ულტის სულის ძალა"
 
-		"UltimateTechPower_postvalue_label" "Ultimate Spirit Power"
+		"UltimateTechPower_postvalue_label" "ულტის სულის ძალა"
 
 		//Corpse Explosion
-		"upgrade_corpse_explosion_desc"			"Kills or assists cause an <span class=\"highlight\">explosion</span> where the victim dies. Kills against heroes have greater radius and damage."
-		"HeroMultiplier_label" "Hero Explosion Multiplier"
-		"HeroMultiplier_postvalue_label" "Hero Explosion Multiplier"
+		"upgrade_corpse_explosion_desc"			"მოკვლა ან ასისტი იწვევს <span class=\"highlight\">აფეთქებას</span> მსხვერპლის სიკვდილის ადგილას. გმირების მოკვლისას აფეთქების რადიუსი და ზიანი მეტია."
+		"HeroMultiplier_label" "გმირის აფეთქების გამამრავლებელი"
+		"HeroMultiplier_postvalue_label" "გმირის აფეთქების გამამრავლებელი"
 		"HeroMultiplier_postfix" "%"
 
 		//Golden Goose Egg
-		"upgrade_goose_egg_desc"	"Gain <span class=\"highlight\">souls over time</span>, as long as you are alive."
-		"upgrade_goose_egg_active_desc"	"Hatch the egg, gaining <span class=\"highlight\">souls</span> and <span class=\"highlight\">permanent buffs</span>.<br><br>The value of the egg grows the longer you hold onto it.<br><br><span class=\"diminish\">Gain a permanent buff per {s:BonusBuffsPerGold} Souls accrued when hatched."
-		"upgrade_goose_egg_stacklabel" "Souls To Gain"
-		"GoldPerMinute_postvalue_label" "Souls per Minute"
+		"upgrade_goose_egg_desc"	"სანამ ცოცხალი ხართ, დროთა განმავლობაში მიიღებთ <span class=\"highlight\">სულებს</span>."
+		"upgrade_goose_egg_active_desc"	"გამოჩეკეთ კვერცხი და მიიღეთ <span class=\"highlight\">სულები</span> და <span class=\"highlight\">მუდმივი ბაფები</span>.<br><br>რაც უფრო დიდხანს შეინახავთ კვერცხს, მით უფრო გაიზრდება მისი ღირებულება.<br><br><span class=\"diminish\">გამოჩეკვისას დაგროვებული ყოველ {s:BonusBuffsPerGold} სულზე მიიღებთ ერთ მუდმივ ბაფს."
+		"upgrade_goose_egg_stacklabel" "მისაღები სულები"
+		"GoldPerMinute_postvalue_label" "სულები წუთში"
 		"GoldPerMinute_prefix" "{s:sign}"
-		"BonusGoldPerMinute_postvalue_label" "Soul Value per Minute"
+		"BonusGoldPerMinute_postvalue_label" "სულის ღირებულება წუთში"
 
-		"SellBonusSouls_label"	"Sell Bonus Souls:"
+		"SellBonusSouls_label"	"დამატებითი სულების გაყიდვა:"
 
 		//"SellBonusSouls_postvalue_label"	"Sell Bonus Souls:"
 		//"SellBonusSouls_postvalue_prefix"	"{g:citadel_inline_attribute:'SoulsIcon'}"
@@ -713,317 +713,317 @@
 		//-----------------------------------------------------------------------------
 		
 		//Healing Rite
-		"upgrade_health_stimpak_desc"					"Grant <span class=\"highlight\">Regen</span> and <span class=\"highlight\">Sprint Speed</span> to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast."
+		"upgrade_health_stimpak_desc"					"სამიზნეს მიანიჭეთ <span class=\"highlight\">რეგენერაცია</span> და <span class=\"highlight\">სირბილის სიჩქარე</span>. ეფექტი მოიხსნება, თუ მტრის მოთამაშისგან ან ობიექტისგან ზიანს მიიღებთ. საკუთარ თავზეც გამოიყენება."
 
 		//Shrink Ray
-		"upgrade_shrink_ray_desc"					"Reduces <span class=\"highlight\">Model Size</span> and grants <span class=\"highlight\">Move Speed</span> to the target. Allows <span class=\"highlight\">usage of tunnels</span> in this mode. Can be self-cast."
+		"upgrade_shrink_ray_desc"					"ამცირებს სამიზნის <span class=\"highlight\">მოდელის ზომას</span> და ზრდის მის <span class=\"highlight\">მოძრაობის სიჩქარეს</span>. ამ მდგომარეობაში შესაძლებელია <span class=\"highlight\">გვირაბების გამოყენება</span>. საკუთარ თავზეც გამოიყენება."
 		
 		//Guardian Ward
-		"upgrade_guardian_ward_desc"		"Provide the target with a <span class=\"highlight\">Barrier</span> and temporary <span class=\"highlight\">Move Speed</span>. <span class=\"diminish\"><br>Can be self-cast.<br>Cooldown is reduced by half when cast on someone else.</span>"
+		"upgrade_guardian_ward_desc"		"სამიზნეს მიანიჭეთ <span class=\"highlight\">ბარიერი</span> და დროებითი <span class=\"highlight\">მოძრაობის სიჩქარე</span>. <span class=\"diminish\"><br>საკუთარ თავზეც გამოიყენება.<br>სხვა სამიზნეზე გამოყენებისას ქულდაუნი ნახევრდება.</span>"
 
 		//Divine Barrier
-		"upgrade_divine_barrier_desc"		"<span class=\"highlight\">Remove all non-stun debuffs</span> from the target and provide them with a <span class=\"highlight\">Barrier</span> and <span class=\"highlight\">Move Speed</span>. <span class=\"diminish\"><br>Can be self-cast. Cooldown is reduced by half when cast on someone else.</span>"
+		"upgrade_divine_barrier_desc"		"<span class=\"highlight\">მოაშორეთ სამიზნეს ყველა არა-გაოგნების დებაფი</span> და მიანიჭეთ <span class=\"highlight\">ბარიერი</span> და <span class=\"highlight\">მოძრაობის სიჩქარე</span>. <span class=\"diminish\"><br>საკუთარ თავზეც გამოიყენება. სხვა სამიზნეზე გამოყენებისას ქულდაუნი ნახევრდება.</span>"
 
 		//Restorative Locket
-		"upgrade_restorative_locket_active_desc"		"When an enemy uses an ability within {s:Radius}m range from you, store one <span class=\"highlight\">Restoration Stack</span>. <br><br>Consume all stacks to <span class=\"highlight\">heal yourself</span> and replenish <span class=\"highlight\">up to {s:MaxStaminaRestore} stamina</span> based on how many stacks you have."
-		"HealPerStack_label"								"Heal Per Stack"	
-		"MinStaminaRestore_label"							"Min Stamina Restore"
-		"MinStaminaRestore_postvalue_label"							"Min Stamina Restore"
-		"MaxStaminaRestore_label"							"Max Stamina Restore"
-		"MaxStaminaRestore_postvalue_label"							"Max Stamina Restore"
+		"upgrade_restorative_locket_active_desc"		"როცა მტერი თქვენგან {s:Radius}მ-ის რადიუსში უნარს გამოიყენებს, შეინახეთ ერთი <span class=\"highlight\">აღდგენის დაგროვება</span>. <br><br>მოიხმარეთ ყველა დაგროვება, რათა <span class=\"highlight\">განიკურნოთ</span> და თქვენი დაგროვებების რაოდენობის მიხედვით აღიდგინოთ <span class=\"highlight\">მაქსიმუმ {s:MaxStaminaRestore} გამძლეობა</span>."
+		"HealPerStack_label"								"განკურნება თითო დაგროვებაზე"
+		"MinStaminaRestore_label"							"გამძლეობის მინიმალური აღდგენა"
+		"MinStaminaRestore_postvalue_label"							"გამძლეობის მინიმალური აღდგენა"
+		"MaxStaminaRestore_label"							"გამძლეობის მაქსიმალური აღდგენა"
+		"MaxStaminaRestore_postvalue_label"							"გამძლეობის მაქსიმალური აღდგენა"
 
-		"HealPerStack_postvalue_label"								"Heal Per Stack"
+		"HealPerStack_postvalue_label"								"განკურნება თითო დაგროვებაზე"
 
 		//Cheat Death
-		"upgrade_cheat_death_unkillable_passive"	"When you would take lethal damage, instead become <span class=\"highlight\">temporarily death immune</span> and <span class=\"highlight\">remove all non-stun debuffs</span>. <br><br>While death immune, you deal <span class=\"highlight\">reduced damage</span> and have <span class=\"highlight\">reduced healing</span>."
-		"DeathImmunityDuration_label"	"Death Immunity Duration"
-		"DeathImmunityDuration_postvalue_label"	"Death Immunity Duration"
-		"DeathImmunityDuration_postfix"	"s"
-		"DeathImmunityDamageReduction_label"		"Damage Reduction"
-		"DeathImmunityDamageReduction_postvalue_label"		"Damage Reduction"
+		"upgrade_cheat_death_unkillable_passive"	"როცა სასიკვდილო ზიანს მიიღებდით, ამის ნაცვლად <span class=\"highlight\">დროებით სიკვდილისგან იმუნური</span> ხდებით და <span class=\"highlight\">ყველა არა-გაოგნების დებაფი გეხსნებათ</span>. <br><br>სიკვდილისგან იმუნურობისას <span class=\"highlight\">ნაკლებ ზიანს</span> აყენებთ და <span class=\"highlight\">ნაკლებად იკურნებით</span>."
+		"DeathImmunityDuration_label"	"სიკვდილისგან იმუნურობის ხანგრძლივობა"
+		"DeathImmunityDuration_postvalue_label"	"სიკვდილისგან იმუნურობის ხანგრძლივობა"
+		"DeathImmunityDuration_postfix"	"წმ"
+		"DeathImmunityDamageReduction_label"		"ზიანის შემცირება"
+		"DeathImmunityDamageReduction_postvalue_label"		"ზიანის შემცირება"
 		"DeathImmunityDamageReduction_postfix"		"%"
 
 		//Healing Booster
-		"upgrade_healing_booster_desc"		"Increases the effectiveness of your <span class=\"highlight\">healing</span>."
+		"upgrade_healing_booster_desc"		"ზრდის თქვენი <span class=\"highlight\">განკურნების</span> ეფექტურობას."
 
 		//Debuff Reducer
-		"upgrade_debuff_reducer_desc"			"Reduces the <span class=\"highlight\">duration</span> of all negative effects applied to you."
+		"upgrade_debuff_reducer_desc"			"ამცირებს თქვენზე დადებული ყველა ნეგატიური ეფექტის <span class=\"highlight\">ხანგრძლივობას</span>."
 
 		//Debuff Remover | Dispel Magic
-		"upgrade_reduce_debuff_duration_active_desc"	"<span class=\"highlight\">Purge all non-ultimate negative effects</span> currently applied to you. If any effects were removed, <span class=\"highlight\">heal yourself</span> and gain a <span class=\"highlight\">move speed bonus</span>. <br><span class=\"diminish\">Cannot be used while Stunned or Slept.</span>"
-		"HealOnActivate_label"		"Heal Amount"
-		"HealOnActivate_postvalue_label"		"Heal Amount"
+		"upgrade_reduce_debuff_duration_active_desc"	"<span class=\"highlight\">მოიშორეთ ყველა ამჟამად მოქმედი არა-ულტიმატური ნეგატიური ეფექტი</span>. თუ ეფექტი მოიხსნა, <span class=\"highlight\">განიკურნეთ</span> და მიიღეთ <span class=\"highlight\">მოძრაობის სიჩქარის ბონუსი</span>. <br><span class=\"diminish\">გაოგნებისას ან ძილისას გამოყენება შეუძლებელია.</span>"
+		"HealOnActivate_label"		"განკურნების ოდენობა"
+		"HealOnActivate_postvalue_label"		"განკურნების ოდენობა"
 
 		"damage_reduction_postfix"						"%"
 
 		//Decay
-		"upgrade_rupture_desc"				"Inflict <span class=\"highlight\">damage over time</span> to a target, dealing damage based on their current health.<br>Decay's damage is non-lethal and does not apply item procs."
-		"HealReductionDuration_label"		"Heal Reduction Duration"
-		"HealReductionDuration_postvalue_label"		"Heal Reduction Duration"
-		"HealReductionDuration_postfix"		"s"
+		"upgrade_rupture_desc"				"სამიზნეს მიაყენეთ <span class=\"highlight\">დროთა განმავლობაში მიყენებული ზიანი</span>, რომელიც მის მიმდინარე სიცოცხლეზეა დამოკიდებული.<br>დაშლის ზიანი სასიკვდილო არ არის და ნივთების დამატებით ეფექტებს არ ააქტიურებს."
+		"HealReductionDuration_label"		"განკურნების შემცირების ხანგრძლივობა"
+		"HealReductionDuration_postvalue_label"		"განკურნების შემცირების ხანგრძლივობა"
+		"HealReductionDuration_postfix"		"წმ"
 
 		//Discord | Scourge
-		"upgrade_discord_desc"						"Apply <span class=\"highlight\">Spirit Resist</span>, <span class=\"highlight\">Debuff Resist</span> and an aura on a friendly target that deals <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'}damage</span> to enemies proportional to their max health. Existing debuffs on the target are reduced.<br>Can be self cast."
-		"MaxHealthPercentAsDPS_label"				"Max Health per second"
-		"MaxHealthPercentAsDPS_postvalue_label"				"Max Health per second"
+		"upgrade_discord_desc"						"მოკავშირე სამიზნეს მიანიჭეთ <span class=\"highlight\">სულის წინააღმდეგობა</span>, <span class=\"highlight\">დებაფის წინაღობა</span> და აურა, რომელიც მტრებს მათი მაქსიმალური სიცოცხლის პროპორციულ <span class=\"highlight\">{g:citadel_inline_attribute:'SpiritIcon'} ზიანს</span> აყენებს. სამიზნეზე უკვე მოქმედი დებაფების ხანგრძლივობა მცირდება.<br>საკუთარ თავზეც გამოიყენება."
+		"MaxHealthPercentAsDPS_label"				"მაქსიმალური სიცოცხლე წამში"
+		"MaxHealthPercentAsDPS_postvalue_label"				"მაქსიმალური სიცოცხლე წამში"
 		"MaxHealthPercentAsDPS_postfix"				"%"
 		
 		//Fortitude
-		"upgrade_chonky_desc"							"After not taking damage for a period, gain health regen."
-		"upgrade_chonky_high_health_passive_desc"		"When you are <span class=\"highlight\">above {s:HealthThreshold}% health</span>, you have bonus <span class=\"highlight\">Move Speed</span>."
+		"upgrade_chonky_desc"							"გარკვეული დროის განმავლობაში ზიანის მიუღებლობის შემდეგ მიიღეთ სიცოცხლის რეგენერაცია."
+		"upgrade_chonky_high_health_passive_desc"		"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:HealthThreshold}%-ზე მეტია</span>, მიიღეთ დამატებითი <span class=\"highlight\">მოძრაობის სიჩქარე</span>."
 
 		//Leech
-		"upgrade_damage_recycler_desc"				"Reduces the effect of enemy applied <span class=\"highlight\">healing reduction</span>."
+		"upgrade_damage_recycler_desc"				"ამცირებს მტრის მიერ დადებული <span class=\"highlight\">განკურნების შემცირების</span> ეფექტს."
 		"LeechHealOnKill_prefix"					"+"
-		"LeechHealOnKill_label"						"Max HP Heal On Kill"
-		"LeechHealOnKill_postvalue_label"						"Max HP Heal On Kill"
+		"LeechHealOnKill_label"						"მაქსიმალური სიცოცხლის განკურნება მოკვლისას"
+		"LeechHealOnKill_postvalue_label"						"მაქსიმალური სიცოცხლის განკურნება მოკვლისას"
 		"LeechHealOnKill_postfix"					"%"
 		
 		//Rebirth
-		"upgrade_personal_rejuvenator_desc"		"Respawns the hero at the spot they died."
-		"RespawnDelay_postfix"						"s"
+		"upgrade_personal_rejuvenator_desc"		"გმირს სიკვდილის ადგილას აცოცხლებს."
+		"RespawnDelay_postfix"						"წმ"
 		"SpawnTimePenalty_prefix"				"+"
-		"SpawnTimePenalty_label"				"Increased Respawn Time"
-		"SpawnTimePenalty_postvalue_label"				"Increased Respawn Time"
-		"SpawnTimePenalty_postfix"				"s"
+		"SpawnTimePenalty_label"				"გაზრდილი აღორძინების დრო"
+		"SpawnTimePenalty_postvalue_label"				"გაზრდილი აღორძინების დრო"
+		"SpawnTimePenalty_postfix"				"წმ"
 
 		//Phantom Strike
-		"upgrade_phantom_strike_desc"			"<span class=\"highlight\">Teleport</span> to an enemy target and pull them to the ground. Dealing <span class=\"highlight\">damage</span>, <span class=\"highlight\">Move speed</span> reduction and <span class=\"highlight\">Disarm</span>."
-		"PhantomStrikeDebuffDuration_label"		"Debuff Duration"
-		"PhantomStrikeDebuffDuration_postvalue_label"		"Debuff Duration"
-		"PhantomStrikeDebuffDuration_postfix"		"s"
-		"modifier_phantom_strike_bulletshield"		"Bullet Shield"
+		"upgrade_phantom_strike_desc"			"<span class=\"highlight\">ტელეპორტირდით</span> მტრის გმირთან და მიწაზე დაანარცხეთ. მიაყენეთ <span class=\"highlight\">ზიანი</span>, შეუმცირეთ <span class=\"highlight\">მოძრაობის სიჩქარე</span> და <span class=\"highlight\">განაიარაღეთ</span>."
+		"PhantomStrikeDebuffDuration_label"		"დებაფის ხანგრძლივობა"
+		"PhantomStrikeDebuffDuration_postvalue_label"		"დებაფის ხანგრძლივობა"
+		"PhantomStrikeDebuffDuration_postfix"		"წმ"
+		"modifier_phantom_strike_bulletshield"		"ტყვიის ფარი"
 
 		//Soul Rebirth
-		"upgrade_rebirth_passive"				"If you die, after {s:RespawnDelay}s you will <span class=\"highlight\">respawn at your death location</span> with partial health."
+		"upgrade_rebirth_passive"				"სიკვდილისას {s:RespawnDelay}წმ-ის შემდეგ <span class=\"highlight\">სიკვდილის ადგილას აღორძინდებით</span> ნაწილობრივი სიცოცხლით."
 
 		//Return Fire
-		"upgrade_return_fire_desc"					"Automatically <span class=\"highlight\">fire a bullet</span> towards any attacker who damages you with their abilities or weapon."
-		"ActiveFireRate_label"						"Fire Rate"
-		"ActiveFireRate_postvalue_label"						"Fire Rate"
+		"upgrade_return_fire_desc"					"ტყვია ავტომატურად <span class=\"highlight\">ესროლება</span> ყველას, ვინც თავისი იარაღით ან უნარით ზიანს მოგაყენებთ."
+		"ActiveFireRate_label"						"სროლის სიჩქარე"
+		"ActiveFireRate_postvalue_label"						"სროლის სიჩქარე"
 		"ActiveFireRate_postfix"						"%"
 
 		//Metal Skin
-		"upgrade_metal_skin_desc"						"Become <span class=\"highlight\">immune to bullets</span>."
-		"AbilityApplyDelay_postfix"						"s"
+		"upgrade_metal_skin_desc"						"გახდით <span class=\"highlight\">ტყვიების მიმართ იმუნური</span>."
+		"AbilityApplyDelay_postfix"						"წმ"
 
 		//Battle Vest
-		"upgrade_regenerating_bullet_shield_desc"	"While you are <span class=\"highlight\">above {s:LifeThreshold}% health</span>, gain <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> and <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>."
+		"upgrade_regenerating_bullet_shield_desc"	"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:LifeThreshold}%-ზე მეტია</span>, მიიღეთ <span class=\"highlight\">{g:citadel_inline_attribute:'WeaponDamage'}</span> და <span class=\"highlight\">{g:citadel_inline_attribute:'BonusFireRate'}</span>."
 
 		//Enchanter's Emblem
-		"upgrade_magic_shield_desc"		"While you are <span class=\"highlight\">above {s:LifeThreshold}% health</span>, gain bonus <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> and <span class=\"highlight\">Cooldown Reduction</span>."
+		"upgrade_magic_shield_desc"		"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:LifeThreshold}%-ზე მეტია</span>, მიიღეთ დამატებითი <span class=\"highlight\">{g:citadel_inline_attribute:'Spirit'}</span> და <span class=\"highlight\">ქულდაუნის შემცირება</span>."
 		
 		// "upgrade_weapon_shielding"						"Weapon Shielding"
-		"upgrade_weapon_shielding_desc"			"Gain a <span class=\"highlight\">Barrier</span> whenever you take significant {g:citadel_inline_attribute:'WeaponDamage'} from enemy Heroes in a small time frame."
-		"DamageWindow_label"								"Time Frame"
-		"DamageWindow_postvalue_label"								"Time Frame"
-		"DamageWindow_postfix"								"s"
+		"upgrade_weapon_shielding_desc"			"მიიღეთ <span class=\"highlight\">ბარიერი</span>, როცა მოკლე დროში მტრის გმირებისგან მნიშვნელოვან {g:citadel_inline_attribute:'WeaponDamage'}-ს მიიღებთ."
+		"DamageWindow_label"								"დროის მონაკვეთი"
+		"DamageWindow_postvalue_label"								"დროის მონაკვეთი"
+		"DamageWindow_postfix"								"წმ"
 		
 		// "upgrade_spirit_bubble"							"Spirit Bubble"
-		"upgrade_spirit_bubble_desc"			"Gain a <span class=\"highlight\">Barrier</span> whenever you take significant {g:citadel_inline_attribute:'SpiritDamage'} from enemy Heroes in a small time frame."
+		"upgrade_spirit_bubble_desc"			"მიიღეთ <span class=\"highlight\">ბარიერი</span>, როცა მოკლე დროში მტრის გმირებისგან მნიშვნელოვან {g:citadel_inline_attribute:'SpiritDamage'}-ს მიიღებთ."
 
 		// "upgrade_grit"							"Grit"
-		"upgrade_grit_desc"			"Gain a <span class=\"highlight\">Barrier</span> for a short duration."
+		"upgrade_grit_desc"			"მცირე ხნით მიიღეთ <span class=\"highlight\">ბარიერი</span>."
 
 		//Unstoppable
-		"upgrade_unstoppable_desc"				"Temporarily suppress <span class=\"highlight\">negative status effects</span> and become <span class=\"highlight\">immune</span> to <span class=\"highlight\">Stun, Silence, Sleep, Root, and Disarm</span>. <br>Cannot be used while <span class=\"highlight\">Stunned</span> or <span class=\"highlight\">Slept</span>."
+		"upgrade_unstoppable_desc"				"დროებით შეაჩერეთ <span class=\"highlight\">ნეგატიური სტატუსის ეფექტები</span> და გახდით <span class=\"highlight\">იმუნური</span> <span class=\"highlight\">გაოგნების, გაჩუმების, ძილის, ფესვებში გახვევისა და განიარაღების</span> მიმართ. <br><span class=\"highlight\">გაოგნებისას</span> ან <span class=\"highlight\">ძილისას</span> გამოყენება შეუძლებელია."
 
 		//Colossus
-		"upgrade_colossus_desc"			"Grow <span class=\"highlight\">larger in size</span>, gaining {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'}, and {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>Nearby enemies suffer from {g:citadel_inline_attribute:'Slow'} and have reduced <span class=\"highlight\">dash speed</span>."
-		"BuffBulletResist_label"		"Bullet Resist"
-		"BuffBulletResist_postvalue_label"		"Bullet Resist"
+		"upgrade_colossus_desc"			"გახდით <span class=\"highlight\">უფრო დიდი</span> და მიიღეთ {g:citadel_inline_attribute:'BulletResist'}, {g:citadel_inline_attribute:'SpiritResist'} და {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>ახლომდებარე მტრები განიცდიან {g:citadel_inline_attribute:'Slow'}-ის ეფექტს და მათი <span class=\"highlight\">დაშის სიჩქარე</span> მცირდება."
+		"BuffBulletResist_label"		"ტყვიის წინაღობა"
+		"BuffBulletResist_postvalue_label"		"ტყვიის წინაღობა"
 		"BuffBulletResist_postfix"		"%"
-		"BuffTechResist_label"			"Spirit Resist"
-		"BuffTechResist_postvalue_label"			"Spirit Resist"
+		"BuffTechResist_label"			"სულის წინააღმდეგობა"
+		"BuffTechResist_postvalue_label"			"სულის წინააღმდეგობა"
 		"BuffTechResist_postfix"		"%"
 
 		// Rebuttal - upgrade_melee_rebuttal
-		"upgrade_melee_rebuttal_desc"				"On a successful <span class=\"highlight\">Parry</span> against an enemy Hero, <span class=\"highlight\">Heal</span> yourself for the damage parried and returns that damage to the target, and temporarily gain increased <span class=\"highlight\">damage.</span>"
+		"upgrade_melee_rebuttal_desc"				"მტრის გმირის <span class=\"highlight\">პარირების</span> წარმატებით შესრულებისას, <span class=\"highlight\">განიკურნეთ</span> პარიებით არიდებული ზიანის ოდენობით და ეს ზიანი სამიზნეს დაუბრუნეთ. ასევე დროებით მიიღეთ გაზრდილი <span class=\"highlight\">ზიანი</span>."
 
 		// Counterspell
-		"upgrade_counterspell_desc"				"Your next parry <span class=\"highlight\">protects you from the damage and effects of enemy abilities and items</span>. On a successful spell parry {g:citadel_inline_attribute:'Heal'} and gain {g:citadel_inline_attribute:'MoveSpeed'} and {g:citadel_inline_attribute:'Spirit'}."
+		"upgrade_counterspell_desc"				"თქვენი შემდეგი პარი <span class=\"highlight\">გიცავთ მტრის უნარებისა და ნივთების ზიანისა და ეფექტებისგან</span>. უნარის წარმატებით პარირებისას მიიღეთ {g:citadel_inline_attribute:'Heal'}, {g:citadel_inline_attribute:'MoveSpeed'} და {g:citadel_inline_attribute:'Spirit'}."
 		
-		"ParrySuccessHealPercentage_label"					"Damage Parried as Heal"
-		"ParrySuccessHealPercentage_postvalue_label"					"Damage Parried as Heal"
+		"ParrySuccessHealPercentage_label"					"პარირებული ზიანი, როგორც განკურნება"
+		"ParrySuccessHealPercentage_postvalue_label"					"პარირებული ზიანი, როგორც განკურნება"
 		"ParrySuccessHealPercentage_postfix"					"%"
 
 		// 
-		"upgrade_tech_purge_desc"	"When below <span class=\"highlight\">{s:HealthThreshold}% health</span>, gain additional Spirit Resist."
-		"upgrade_improved_bullet_armor_desc"	"When below <span class=\"highlight\">{s:HealthThreshold}% health</span>, gain additional <span class=\"highlight\">Bullet Resist</span>."
+		"upgrade_tech_purge_desc"	"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:HealthThreshold}%-ზე ნაკლებია</span>, მიიღეთ დამატებითი სულის წინააღმდეგობა."
+		"upgrade_improved_bullet_armor_desc"	"როცა თქვენი სიცოცხლე <span class=\"highlight\">{s:HealthThreshold}%-ზე ნაკლებია</span>, მიიღეთ დამატებითი <span class=\"highlight\">ტყვიის წინაღობა</span>."
 
 		// Spellbreaker
-		"upgrade_spellbreaker_desc"				"The next instance of high {g:citadel_inline_attribute:'SpiritDamage'} you take is significantly reduced."
-		"SpiritDamageReductionProc_label"		"Spirit Damage Reduction"
-		"SpiritDamageReductionProc_postvalue_label"		"Spirit Damage Reduction"
+		"upgrade_spellbreaker_desc"				"მაღალი {g:citadel_inline_attribute:'SpiritDamage'}-ის შემდეგი მიღება მნიშვნელოვნად შემცირდება."
+		"SpiritDamageReductionProc_label"		"სულის ზიანის შემცირება"
+		"SpiritDamageReductionProc_postvalue_label"		"სულის ზიანის შემცირება"
 		"SpiritDamageReductionProc_postfix"		"%"
 
-		"upgrade_juggernaut_slow_desc"			"Enemies that shoot you have their <span class=\"highlight\">Fire Rate</span> slowed."
-		"FireRateSlowDuration_label"			"Duration"
-		"FireRateSlowDuration_postvalue_label"			"Duration"
-		"FireRateSlowDuration_postfix"			"s"
+		"upgrade_juggernaut_slow_desc"			"მტერს, რომელიც გესვრით, <span class=\"highlight\">სროლის სიჩქარე</span> უნელდება."
+		"FireRateSlowDuration_label"			"ხანგრძლივობა"
+		"FireRateSlowDuration_postvalue_label"			"ხანგრძლივობა"
+		"FireRateSlowDuration_postfix"			"წმ"
 
-		"upgrade_trophy_collector_desc"			"Whenever you score an <span class=\"highlight\">assist or kill</span>, gain extra <span class=\"highlight\">sprint</span>, <span class=\"highlight\">ability range</span> and <span class=\"highlight\">passive soul generation</span>. This effect stacks and persists through death."
-		"StackingGoldPerMinute_label"			"Souls per Minute"
-		"StackingGoldPerMinute_postvalue_label"			"Souls per Minute"
+		"upgrade_trophy_collector_desc"			"<span class=\"highlight\">ასისტის მიღების ან მტრის მოკვლისას</span> მიიღებთ დამატებით <span class=\"highlight\">სირბილის სიჩქარეს</span>, <span class=\"highlight\">უნარის მანძილს</span> და <span class=\"highlight\">სულების პასიურ დაგროვებას</span>. ეს ეფექტი გროვდება და სიკვდილის შემდეგაც ნარჩუნდება."
+		"StackingGoldPerMinute_label"			"სულები წუთში"
+		"StackingGoldPerMinute_postvalue_label"			"სულები წუთში"
 		
 		// Indomitable
-		"upgrade_upgrade_auto_cleanse_desc"		"The next <span class=\"highlight\">Stun, Chain, Immobilize, Sleep, Silence or Fear</span> is automatically cleansed. When this happens, you gain a <span class=\"highlight\">barrier</span> and all your <span class=\"highlight\">ability cooldowns</span> get reduced by {s:CooldownReductionOnProc}%."
+		"upgrade_upgrade_auto_cleanse_desc"		"შემდეგი <span class=\"highlight\">გაოგნება, მიჯაჭვა, გაშეშება, ძილი, გაჩუმება ან შიში</span> ავტომატურად მოიხსნება. ამისას მიიღებთ <span class=\"highlight\">ბარიერს</span> და ყველა თქვენი <span class=\"highlight\">უნარის ქულდაუნი</span> {s:CooldownReductionOnProc}%-ით შემცირდება."
 		
 		//-----------------------------------------------------------------------------
 		// Upgrades: Utility
 		//----------------------------------------------------------------------------- 
 		
 		//Superior Stamina
-		"upgrade_superior_stamina_passive"			"Allows an additional use of <span class=\"highlight\">Air Jump</span> or <span class=\"highlight\">Air Dash</span> before landing."
+		"upgrade_superior_stamina_passive"			"დაშვებამდე შეგიძლიათ დამატებით ერთხელ გამოიყენოთ <span class=\"highlight\">ჰაერში ხტომა</span> ან <span class=\"highlight\">ჰაერში დაშის</span> უნარი."
 
 		//Enduring Speed
-		"upgrade_cardio_calibrator_desc"			"Reduces the effect of enemy <span class=\"highlight\">Move Speed</span> penalties."
+		"upgrade_cardio_calibrator_desc"			"ამცირებს მტრის <span class=\"highlight\">მოძრაობის სიჩქარის</span> ჯარიმების ეფექტს."
 
 		//Health Nova
-		"upgrade_health_nova_desc"					"<span class=\"highlight\">Heal</span> yourself and nearby allies."
+		"upgrade_health_nova_desc"					"<span class=\"highlight\">განკურნეთ</span> საკუთარი თავი და ახლომდებარე მოკავშირეები."
 
 		//Shadow Weave
-		"upgrade_cloaking_device_active_desc"		"Become <span class=\"highlight\">Stealthed</span>. Whenever you take damage while Stealthed you get briefly revealed."
-		"upgrade_cloaking_device_active_ambush_desc"	"<br>Attacking or using an ability will end your stealth and start an <span class=\"highlight\">ambush</span>, temporarily granting you bonus <span class=\"highlight\">Weapon Damage</span> and <span class=\"highlight\">Spirit Power</span>."
-		"modifier_cloaking_device_active_stealth"		"Shadow Weave - Stealth"
-		"modifier_cloaking_device_active_ambush"		"Shadow Weave - Ambush"
+		"upgrade_cloaking_device_active_desc"		"გახდით <span class=\"highlight\">უხილავი</span>. უხილავობისას ზიანის მიღებისას მცირე ხნით გამოჩნდებით."
+		"upgrade_cloaking_device_active_ambush_desc"	"<br>შეტევა ან უნარის გამოყენება უხილავობას დაასრულებს და დაიწყებს <span class=\"highlight\">ჩასაფრებას</span>, დროებით მოგანიჭებთ დამატებით <span class=\"highlight\">იარაღის ზიანსა</span> და <span class=\"highlight\">სულის ძალას</span>."
+		"modifier_cloaking_device_active_stealth"		"ჩრდილის ქსოვა - უხილავობა"
+		"modifier_cloaking_device_active_ambush"		"ჩრდილის ქსოვა - ჩასაფრება"
 		"AmbushBonusTechPower_prefix"					"+"
-		"AmbushBonusTechPower_label"					"Ambush Spirit Power"
-		"AmbushBonusTechPower_postvalue_label"					"Ambush Spirit Power"
+		"AmbushBonusTechPower_label"					"ჩასაფრების სულის ძალა"
+		"AmbushBonusTechPower_postvalue_label"					"ჩასაფრების სულის ძალა"
 		"AmbushBonusWeaponDamage_prefix"					"+"
-		"AmbushBonusWeaponDamage_label"					"Ambush Weapon Damage"
-		"AmbushBonusWeaponDamage_postvalue_label"					"Ambush Weapon Damage"
+		"AmbushBonusWeaponDamage_label"					"ჩასაფრების იარაღის ზიანი"
+		"AmbushBonusWeaponDamage_postvalue_label"					"ჩასაფრების იარაღის ზიანი"
 		"AmbushBonusWeaponDamage_postfix"					"%"
-		"AmbushBonusMeleeDamage_label"					"Ambush Melee Damage"
-		"AmbushBonusMeleeDamage_postvalue_label"		"Ambush Melee Damage"
+		"AmbushBonusMeleeDamage_label"					"ჩასაფრების ახლო ბრძოლის ზიანი"
+		"AmbushBonusMeleeDamage_postvalue_label"		"ჩასაფრების ახლო ბრძოლის ზიანი"
 		"AmbushBonusMeleeDamage_postfix"				"%"
-		"AmbushDuration_label"						"Ambush Duration"
-		"AmbushDuration_postvalue_label"						"Ambush Duration"
-		"AmbushDuration_postfix"						"s"
-		"AmbushBuildUpDuration_label"				"Time to Full Ambush"
-		"AmbushBuildUpDuration_postvalue_label"		"Time to Full Ambush"
-		"AmbushBuildUpDuration_postfix"				"s"
-		"StealthDuration_label"						"Stealth Duration"
-		"StealthDuration_postvalue_label"						"Stealth Duration"
-		"StealthDuration_postfix"						"s"
-		"SpottedRadius_label"						"Spot Radius"
-		"SpottedRadius_postvalue_label"						"Spot Radius"
-		"SpottedRadius_postfix"						"m"
+		"AmbushDuration_label"						"ჩასაფრების ხანგრძლივობა"
+		"AmbushDuration_postvalue_label"						"ჩასაფრების ხანგრძლივობა"
+		"AmbushDuration_postfix"						"წმ"
+		"AmbushBuildUpDuration_label"				"ჩასაფრების სრულად მომზადების დრო"
+		"AmbushBuildUpDuration_postvalue_label"		"ჩასაფრების სრულად მომზადების დრო"
+		"AmbushBuildUpDuration_postfix"				"წმ"
+		"StealthDuration_label"						"უხილავობის ხანგრძლივობა"
+		"StealthDuration_postvalue_label"						"უხილავობის ხანგრძლივობა"
+		"StealthDuration_postfix"						"წმ"
+		"SpottedRadius_label"						"შემჩნევის რადიუსი"
+		"SpottedRadius_postvalue_label"						"შემჩნევის რადიუსი"
+		"SpottedRadius_postfix"						"მ"
 
 		//Majestic Leap
-		"upgrade_rocket_booster_desc"				"<span class=\"highlight\">Launch yourself</span> high into the air and grant yourself a <span class=\"highlight\">Barrier</span>. While in the air, you can use the active again to drop down faster.<br><br><span class=\"diminish\">Cannot be used for {s:InterruptCooldown}s if attacked by enemy Hero.</span>"
-		"upgrade_rocket_booster_drop_down"			"Drop Down"
+		"upgrade_rocket_booster_desc"				"<span class=\"highlight\">ჰაერში აიჭერით</span> და მიიღეთ <span class=\"highlight\">ბარიერი</span>. ჰაერში ყოფნისას აქტიური უნარის ხელახლა გამოყენებით უფრო სწრაფად დაეშვებით.<br><br><span class=\"diminish\">მტრის გმირის თავდასხმის შემდეგ {s:InterruptCooldown}წმ-ის განმავლობაში გამოყენება შეუძლებელია.</span>"
+		"upgrade_rocket_booster_drop_down"			"დაეშვით"
 		
 		//Drain Will
-		"SpiritStealDuration_postfix"	"s"
+		"SpiritStealDuration_postfix"	"წმ"
 
 		//Reactive Barrier
-		"upgrade_vex_barrier_desc"		"Gain a <span class=\"highlight\">Barrier</span> when you are <span class=\"highlight\">Stunned, Chained, Immobilized, Slept or Silenced</span>."
+		"upgrade_vex_barrier_desc"		"მიიღეთ <span class=\"highlight\">ბარიერი</span>, როცა <span class=\"highlight\">გაოგნებული, მიჯაჭვული, გაშეშებული, მძინარე ან გაჩუმებული</span> ხართ."
 
 		//Spell Shield
-		"upgrade_spellshield_desc"		"Block the next {g:citadel_inline_attribute:'SpiritDamage'} or <span class=\"highlight\">Debuff</span>, preventing its effects. Only regenerates outside of combat."
-		"upgrade_spellshield_shield"	"Anti-Spirit Sigil"
-		"upgrade_spellshield/modifier_spellshield_linger_buff"  "Hexafoil Ward Broken!"
-		"SpellShieldFlavorText_label"	"Label!"
+		"upgrade_spellshield_desc"		"დაბლოკეთ შემდეგი {g:citadel_inline_attribute:'SpiritDamage'} ან <span class=\"highlight\">დებაფი</span> და თავიდან აიცილეთ მისი ეფექტი. აღდგება მხოლოდ ბრძოლის გარეთ."
+		"upgrade_spellshield_shield"	"სულის საწინააღმდეგო სიგილი"
+		"upgrade_spellshield/modifier_spellshield_linger_buff"  "Hexafoil Ward გატყდა!"
+		"SpellShieldFlavorText_label"	"იარლიყი!"
 
-		"SpellShieldFlavorText_postvalue_label"	"Label!"
+		"SpellShieldFlavorText_postvalue_label"	"იარლიყი!"
 
 		//Heal On Level
-		"upgrade_heal_on_level_desc"	"When you receive a <span class=\"highlight\">Boon</span>, automatically <span class=\"highlight\">heal</span>."
-		"upgrade_heal_on_level_buff"	"Heal On Level"
-		"HealOnlevelHealAmount_label"	"Heal Amount"
-		"HealOnlevelHealAmount_postvalue_label"	"Heal Amount"
-		"upgrade_heal_on_level/heal_on_level_buff"			"Heal On Level"
+		"upgrade_heal_on_level_desc"	"როცა <span class=\"highlight\">დონეს</span> მიიღებთ, ავტომატურად <span class=\"highlight\">განიკურნებით</span>."
+		"upgrade_heal_on_level_buff"	"განკურნება დონის მიღებისას"
+		"HealOnlevelHealAmount_label"	"განკურნების ოდენობა"
+		"HealOnlevelHealAmount_postvalue_label"	"განკურნების ოდენობა"
+		"upgrade_heal_on_level/heal_on_level_buff"			"განკურნება დონის მიღებისას"
 
 		//Absorbing armor / witchmail
-		"upgrade_absorbing_armor_desc" "Taking heavy hits of {g:citadel_inline_attribute:'SpiritDamage'} from an enemy reduces a <span class=\"highlight\">random ability cooldown</span>."
+		"upgrade_absorbing_armor_desc" "მტრის ძლიერი {g:citadel_inline_attribute:'SpiritDamage'}-ის დარტყმების მიღებისას <span class=\"highlight\">შემთხვევითი უნარის ქულდაუნი</span> მცირდება."
 
 		//Healing Buff
-		"upgrade_healbuff_desc" "Applying {g:citadel_inline_attribute:'Heal'} to yourself or an ally grants the target {g:citadel_inline_attribute:'BonusFireRate'} and {g:citadel_inline_attribute:'BonusMoveSpeed'}.<br><br><span class=\"diminish\">Does not apply on innate Regen or passive Bullet/Spirit Lifesteals.</span>"
+		"upgrade_healbuff_desc" "საკუთარ თავზე ან მოკავშირეზე {g:citadel_inline_attribute:'Heal'}-ის გამოყენება სამიზნეს ანიჭებს {g:citadel_inline_attribute:'BonusFireRate'}-სა და {g:citadel_inline_attribute:'BonusMoveSpeed'}-ს.<br><br><span class=\"diminish\">არ მოქმედებს თანდაყოლილ რეგენერაციასა და ტყვიით/სულით პასიურ სიცოცხლის მოპარვაზე.</span>"
 
 		//Infinite Magazine
-		"upgrade_infinitemagazine_desc" "Gain <span class=\"highlight\">infinite ammo</span> and {g:citadel_inline_attribute:'BonusFireRate'}."
+		"upgrade_infinitemagazine_desc" "მიიღეთ <span class=\"highlight\">უსასრულო ტყვიები</span> და {g:citadel_inline_attribute:'BonusFireRate'}."
 
 		//APRounds
-		"upgrade_aprounds_desc" "Your Bullets have a chance to become unavoidable, <span class=\"highlight\">piercing through</span> enemies and <span class=\"highlight\">ignoring their Bullet Resistance</span>."
+		"upgrade_aprounds_desc" "თქვენს ტყვიებს აქვთ გარდაუვლად ქცევის შანსი: <span class=\"highlight\">გაიარონ</span> მტრებში და <span class=\"highlight\">უგულებელყონ მათი ტყვიის წინაღობა</span>."
 
 		//Deflecting Armor
-		"upgrade_deflecting_armor_desc" "Gain a chance to either deflect incoming bullets, preventing all {g:citadel_inline_attribute:'WeaponDamage'} or prevent all <span class=\"highlight\">on-hit effects</span> from bullets."
-		"DeflectionPercent_label" "Deflection Percent"
-		"DeflectionPercent_postvalue_label" "Deflection Percent"
+		"upgrade_deflecting_armor_desc" "მიიღეთ შემომავალი ტყვიების არეკვლის შანსი, რაც თავიდან აგაცილებთ მთელ {g:citadel_inline_attribute:'WeaponDamage'}-ს, ან ტყვიების ყველა <span class=\"highlight\">დარტყმისას მოქმედ ეფექტს</span>."
+		"DeflectionPercent_label" "არეკვლის პროცენტი"
+		"DeflectionPercent_postvalue_label" "არეკვლის პროცენტი"
 		"DeflectionPercent_postfix" "%"	
 		
-		"BulletProcDeflectionPercent_label" "On-Hit Prevention Percent"
-		"BulletProcDeflectionPercent_postvalue_label" "On-Hit Prevention Percent"
+		"BulletProcDeflectionPercent_label" "დარტყმისას ეფექტის აცილების პროცენტი"
+		"BulletProcDeflectionPercent_postvalue_label" "დარტყმისას ეფექტის აცილების პროცენტი"
 		"BulletProcDeflectionPercent_postfix" "%"
 
 		// Shadow Step Active
-		"upgrade_shadow_step_desc"	"<span class=\"highlight\">Teleport</span> straight ahead."
+		"upgrade_shadow_step_desc"	"<span class=\"highlight\">ტელეპორტირდით</span> პირდაპირ წინ."
 
 		//Shadow Step Passive
-		"upgrade_shadow_step_passive_desc"	"Periodically deals {g:citadel_inline_attribute:'SpiritDamage'} to all nearby enemies."
+		"upgrade_shadow_step_passive_desc"	"პერიოდულად აყენებს {g:citadel_inline_attribute:'SpiritDamage'}-ს ყველა ახლომდებარე მტერს."
 
-		"upgrade_haunting_scream_desc"	"Launch an expanding projectile which <span class=\"highlight\">Curses</span> enemies for a short duration."
+		"upgrade_haunting_scream_desc"	"გაისროლეთ გაფართოებადი ჭურვი, რომელიც მცირე ხნით <span class=\"highlight\">წყევლის</span> მტრებს."
 		
-		"upgrade_apex_combat_desc"		"Your bullets will <span class=\"highlight\">ricochet</span> on enemies near your target, <span class=\"highlight\">applying any bullet procs</span> and <span class=\"highlight\">dealing a percentage of the original damage.</span>"
+		"upgrade_apex_combat_desc"		"თქვენი ტყვიები სამიზნესთან ახლოს მყოფ მტრებს <span class=\"highlight\">რიკოშეტით ხვდება</span>, <span class=\"highlight\">ტყვიის ყველა დამატებით ეფექტს ააქტიურებს</span> და <span class=\"highlight\">თავდაპირველი ზიანის გარკვეულ პროცენტს აყენებს</span>."
 
-		"upgrade_aerial_supremacy_passive"			"Allows <span class=\"highlight\">unlimited</span> use of <span class=\"highlight\">Air Jump</span> or <span class=\"highlight\">Air Dash</span> before landing."
+		"upgrade_aerial_supremacy_passive"			"დაშვებამდე შეგიძლიათ <span class=\"highlight\">უსასრულოდ</span> გამოიყენოთ <span class=\"highlight\">ჰაერში ხტომა</span> ან <span class=\"highlight\">ჰაერში დაშის</span> უნარი."
 
-		"upgrade_infinite_rounds_desc" "You have <span class=\"highlight\">infinite</span> ammo."
+		"upgrade_infinite_rounds_desc" "თქვენ გაქვთ <span class=\"highlight\">უსასრულო</span> ტყვიები."
 
 		// BulletShredImbue Ballistic Enchantment
-		"upgrade_bulletshredimbue_desc" "Imbue an ability with increased <span class=\"highlight\">range</span>. Dealing damage with that ability grants you increased <span class=\"highlight\">weapon damage</span> per <span class=\"highlight\">unique hero hit</span>. Has reduced effect on non-heroes."
+		"upgrade_bulletshredimbue_desc" "გააძლიერეთ უნარი, რათა გაიზარდოს მისი <span class=\"highlight\">მანძილი</span>. ამ უნარით ზიანის მიყენება ყოველი <span class=\"highlight\">განსხვავებული გმირისთვის მოხვედრისას</span> ზრდის თქვენს <span class=\"highlight\">იარაღის ზიანს</span>. არა-გმირებზე ეფექტი შემცირებულია."
 
 		// Recharging Bullets
-		"upgrade_rechargingbullets_desc" "Dealing significant {g:citadel_inline_attribute:'WeaponDamage'} replenishes a charge for <span class=\"highlight\">each of your charged abilities</span>."
-		"CooldownReductionOnProc_postvalue_label" "Cooldown Reduction"
-		"CooldownReductionOnProc_label" "Cooldown Reduction"
-		"CooldownReductionOnProc_postfix" "s"
+		"upgrade_rechargingbullets_desc" "მნიშვნელოვანი {g:citadel_inline_attribute:'WeaponDamage'}-ის მიყენება აღადგენს <span class=\"highlight\">თითოეული დამუხტული უნარის</span> ერთ მუხტს."
+		"CooldownReductionOnProc_postvalue_label" "ქულდაუნის შემცირება"
+		"CooldownReductionOnProc_label" "ქულდაუნის შემცირება"
+		"CooldownReductionOnProc_postfix" "წმ"
 		"CooldownReductionOnProc_prefix" "{s:sign}"
 
 
 		//-----------------------------------------------------------------------------
 		// Street Brawl Tier5
 		//----------------------------------------------------------------------------- 
-		"upgrade_icarus_wings_desc"		"When Airborne, you deal more damage. Allows <span class=\"highlight\">unlimited</span> Air Dash and Jumping."
-		"upgrade_mystical_piano_desc"	"After a short delay, enemies in the target area will be stunned and have their stamina depleted. After the stun they will be temporarily dazed."
-		"upgrade_nullification_aura_desc"	"Removes any positive buffs and prevents stamina usage and healing effects on enemies."
-		"upgrade_nullification_aura_deathdamage_desc"	"Deals heavy spirit damage upon your death."
-		"upgrade_celestial_guidance_desc"	"Applies an extremely powerful cleanse that replenishes your allies globally."
-		"upgrade_eternal_gift_desc"			"Periodically gain a random permanent stat buff."
-		"upgrade_eternal_gift_respawn_desc"		"Reduces your next death's respawn timer."
-		"upgrade_patrons_blessing_desc"			"Provides yourself and allies with a powerful spirit focused aura. Has reduced values on allies."
-		"upgrade_patrons_blessing_proc_desc"	"Dealing significant <span class=\"highlight\">Damage</span> to an enemy Hero within {s:DamageThresholdDuration}s causes you to heal yourself and nearby allies."
+		"upgrade_icarus_wings_desc"		"ჰაერში ყოფნისას მეტ ზიანს აყენებთ. შეგიძლიათ <span class=\"highlight\">უსასრულოდ</span> გამოიყენოთ ჰაერში დაშისა და ხტომის უნარები."
+		"upgrade_mystical_piano_desc"	"მცირე დაყოვნების შემდეგ სამიზნე არეში მტრები გაოგნდებიან და გამძლეობას დაკარგავენ. გაოგნების დასრულების შემდეგ ისინი დროებით თავბრუდახვეულები იქნებიან."
+		"upgrade_nullification_aura_desc"	"ხსნის ყველა დადებით ბაფს და მტრებს გამძლეობის გამოყენებასა და განკურნებას უკრძალავს."
+		"upgrade_nullification_aura_deathdamage_desc"	"სიკვდილისას აყენებს დიდ სულის ზიანს."
+		"upgrade_celestial_guidance_desc"	"იყენებს უკიდურესად ძლიერ გამწმენდ ეფექტს, რომელიც გლობალურად აღადგენს მოკავშირეებს."
+		"upgrade_eternal_gift_desc"			"პერიოდულად მიიღეთ შემთხვევითი მუდმივი მახასიათებლის ბაფი."
+		"upgrade_eternal_gift_respawn_desc"		"ამცირებს თქვენი შემდეგი სიკვდილის შემდეგ აღორძინების დროს."
+		"upgrade_patrons_blessing_desc"			"თქვენ და მოკავშირეებს ანიჭებს სულზე ორიენტირებულ ძლიერ აურას. მოკავშირეებზე ეფექტი შემცირებულია."
+		"upgrade_patrons_blessing_proc_desc"	"თუ მტრის გმირს მნიშვნელოვან <span class=\"highlight\">ზიანს</span> მიაყენებთ {s:DamageThresholdDuration} წმ-ის განმავლობაში, თქვენ და ახლომდებარე მოკავშირეებიც განიკურნებით."
 
-		"AllyPercentage_postvalue_label" "Ally Percentage"
-		"AllyPercentage_label" "Ally Percentage"
+		"AllyPercentage_postvalue_label" "მოკავშირის პროცენტი"
+		"AllyPercentage_label" "მოკავშირის პროცენტი"
 		"AllyPercentage_postfix" "%"
 		"AllyPercentage_prefix" "{s:sign}"
-		"RespawnTime_postvalue_label" "Respawn Time"
-		"RespawnTime_label" "Respawn Time"
+		"RespawnTime_postvalue_label" "აღორძინების დრო"
+		"RespawnTime_label" "აღორძინების დრო"
 		"RespawnTime_postfix" "%"
 		"RespawnTime_prefix" "{s:sign}"
 
-		"upgrade_eldritch_shot_desc"			"Your next bullet applies a powerful debuff reducing the enemy's damage output, healing and movement speed. It also deals {g:citadel_inline_attribute:'BonusSpiritDamage'} based on the target's current Health. <br><br>The bullet is larger and penetrates through targets."
-		"upgrade_cloak_of_opportunity_desc"		"Block the next debuff that would apply <span class=\"highlight\">movement lock, Stun, Chained, Immobilize, Sleep, or Fear</span> and become <span class=\"highlight\">Unstoppable</span>. Also gain a <span class=\"highlight\">Barrier</span> and bonus {g:citadel_inline_attribute:'MoveSpeed'}"
-		"upgrade_runed_gauntlets_desc"			"Every time you land a heavy melee, your existing cooldowns get reduced."
-		"upgrade_runed_gauntlets_parry_desc"		"Pierces through parry."
-		"upgrade_electric_slippers_desc"		"Allow <span class=\"highlight\">sliding up hills</span>. When sliding, <span class=\"highlight\">evade bullets</span>, gain <span class=\"highlight\">fire rate</span> and <span class=\"highlight\">deal spirit damage to enemies around you</span>. <span class=\"diminish\"><br><br>Cooldown is per target.</span>"
-		"upgrade_prism_blast_desc"				"You enter a void state and become <span class=\"highlight\">untargetable and invincible</span> for a short duration, during which lasers blast out and rotate around you."
-		"upgrade_unstable_concoction_desc"		"Consume a concoction that grants you <span class=\"highlight\">Unstoppable</span> and increased <span class=\"highlight\">speed, health, spirit and weapon damage</span>. After a short duration <span class=\"highlight\">you die and explode</span>, stunning nearby enemies and dealing damage based on your maximum health. Dying this way reduces your respawn time by <span class=\"highlight\">{s:RespawnTimeMod}%</span>."
-		"upgrade_shivas_bracelet_desc"			"Imbued ability has its <span class=\"highlight\">Cooldown reduced</span> and gains <span class=\"highlight\">Spirit Power</span>. When the ability deals damage, <span class=\"highlight\">freeze</span> the target and apply <span class=\"highlight\">bonus damage</span>. <span class=\"diminish\"><br><br>Cooldown is per target.</span>"
-		"upgrade_shadow_strike_desc"			"Go <span class=\"highlight\">invisible</span> on <span class=\"highlight\">Stamina use</span> with no detection range. <br><br>Your next <span class=\"highlight\">melee attack</span> will cause you to <span class=\"highlight\">steal bullet and spirit resistance</span> and deal <span class=\"highlight\">damage over time</span>."
-		"upgrade_omnicharge_pendant_desc"		"Imbue any active non-ultimate ability with <span class=\"highlight\">Bonus Ability Charges</span>. Already charged abilities receive more bonus charges."
-		"upgrade_omnicharge_pendant_charges"	"Bonus Charges"
+		"upgrade_eldritch_shot_desc"			"თქვენი შემდეგი ტყვია ძლიერ დებაფს ადებს, რომელიც ამცირებს მტრის მიყენებულ ზიანს, განკურნებასა და მოძრაობის სიჩქარეს. ასევე აყენებს {g:citadel_inline_attribute:'BonusSpiritDamage'}-ს, რაც სამიზნის მიმდინარე სიცოცხლეზეა დამოკიდებული. <br><br>ტყვია უფრო დიდია და სამიზნეებს ხვრეტს."
+		"upgrade_cloak_of_opportunity_desc"		"დაბლოკეთ შემდეგი დებაფი, რომელიც გამოიწვევდა <span class=\"highlight\">მოძრაობის შეზღუდვას, გაოგნებას, მიჯაჭვას, გაშეშებას, ძილს ან შიშს</span>, და გახდით <span class=\"highlight\">შეუჩერებელი</span>. ასევე მიიღეთ <span class=\"highlight\">ბარიერი</span> და დამატებითი {g:citadel_inline_attribute:'MoveSpeed'}."
+		"upgrade_runed_gauntlets_desc"			"ყოველ ჯერზე, როცა მძიმე ახლო ბრძოლით მოხვდებით, თქვენი მიმდინარე ქულდაუნები შემცირდება."
+		"upgrade_runed_gauntlets_parry_desc"		"არღვევს პარირებას."
+		"upgrade_electric_slippers_desc"		"შესაძლებელია <span class=\"highlight\">აღმართზე სრიალი</span>. სრიალისას <span class=\"highlight\">აირიდეთ ტყვიები</span>, მიიღეთ <span class=\"highlight\">სროლის სიჩქარე</span> და <span class=\"highlight\">მიაყენეთ სულის ზიანი ახლომდებარე მტრებს</span>. <span class=\"diminish\"><br><br>ქულდაუნი თითო სამიზნეზეა.</span>"
+		"upgrade_prism_blast_desc"				"მცირე ხნით გადადით სიცარიელის მდგომარეობაში და გახდით <span class=\"highlight\">მიუწვდომელი და დაუმარცხებელი</span>. ამ დროს ლაზერები ისვრიან და თქვენს გარშემო ბრუნავენ."
+		"upgrade_unstable_concoction_desc"		"მიიღეთ ნაზავი, რომელიც <span class=\"highlight\">შეუჩერებლობას</span> და გაზრდილ <span class=\"highlight\">სიჩქარეს, სიცოცხლეს, სულის ძალასა და იარაღის ზიანს</span> მოგანიჭებთ. მცირე ხნის შემდეგ <span class=\"highlight\">მოკვდებით და აფეთქდებით</span>, გააოგნებთ ახლომდებარე მტრებს და ზიანს მიაყენებთ თქვენი მაქსიმალური სიცოცხლის მიხედვით. ამგვარად სიკვდილი აღორძინების დროს <span class=\"highlight\">{s:RespawnTimeMod}%-ით</span> ამცირებს."
+		"upgrade_shivas_bracelet_desc"			"გაძლიერებული უნარის <span class=\"highlight\">ქულდაუნი მცირდება</span> და ის იღებს <span class=\"highlight\">სულის ძალას</span>. უნარის მიერ ზიანის მიყენებისას <span class=\"highlight\">გაყინეთ</span> სამიზნე და მიაყენეთ <span class=\"highlight\">დამატებითი ზიანი</span>. <span class=\"diminish\"><br><br>ქულდაუნი თითო სამიზნეზეა.</span>"
+		"upgrade_shadow_strike_desc"			"<span class=\"highlight\">გამძლეობის გამოყენებისას</span> გახდით <span class=\"highlight\">უხილავი</span> გამოვლენის რადიუსის გარეშე. <br><br>თქვენი შემდეგი <span class=\"highlight\">ახლო ბრძოლის შეტევა</span> მოგაპარავთ <span class=\"highlight\">ტყვიისა და სულის წინააღმდეგობას</span> და მიაყენებს <span class=\"highlight\">დროთა განმავლობაში ზიანს</span>."
+		"upgrade_omnicharge_pendant_desc"		"გააძლიერეთ ნებისმიერი აქტიური არაულტიმატური უნარი <span class=\"highlight\">დამატებითი უნარის მუხტებით</span>. უკვე დამუხტული უნარები მეტ დამატებით მუხტს იღებს."
+		"upgrade_omnicharge_pendant_charges"	"დამატებითი მუხტები"
 
 		//-----------------------------------------------------------------------------
 		// Cosmetic
 		//----------------------------------------------------------------------------- 
-		"HealPerMinute_label"			"Heal Increase Per Minute"
-		"TechPowerPerMinute_label"		"Spirit Power Increase Per Minute"
-		"BonusFireRatePerMinute_label"		"Fire Rate Increase Per Minute"
-		"BonusMoveSpeedPerMinute_label"		"Move Speed Increase Per Minute"
+		"HealPerMinute_label"			"განკურნების ზრდა წუთში"
+		"TechPowerPerMinute_label"		"სულის ძალის ზრდა წუთში"
+		"BonusFireRatePerMinute_label"		"სროლის სიჩქარის ზრდა წუთში"
+		"BonusMoveSpeedPerMinute_label"		"მოძრაობის სიჩქარის ზრდა წუთში"
 
-		"cosmetic_item_voting_poster"		"Place Poster"
+		"cosmetic_item_voting_poster"		"პოსტერის განთავსება"
 	}
 }
